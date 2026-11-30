@@ -2,6 +2,469 @@
  "version": 1,
  "entries": [
   {
+   "at": "2026-11-30T19:28:50.847Z",
+   "commit": "471427e76857d584a8e4ee5aaaa74105d4b6ca25",
+   "added": [
+    {
+     "id": "api-colorid-1j0sui01rp",
+     "name": "ColorID",
+     "category": "Art & Design"
+    },
+    {
+     "id": "api-drint-05hoq7j18y",
+     "name": "Drint",
+     "category": "Art & Design"
+    },
+    {
+     "id": "api-carbium-0dtokku0va",
+     "name": "Carbium",
+     "category": "Blockchain"
+    },
+    {
+     "id": "api-openquran-1wyq7sa1iw",
+     "name": "OpenQuran",
+     "category": "Books"
+    },
+    {
+     "id": "api-sovereign-logos-0599m6g06h",
+     "name": "Sovereign Logos",
+     "category": "Books"
+    },
+    {
+     "id": "api-belfirm-0uz6t4803y",
+     "name": "Belfirm",
+     "category": "Business"
+    },
+    {
+     "id": "api-hailtrades-1pis4dx0hy",
+     "name": "Hailtrades",
+     "category": "Business"
+    },
+    {
+     "id": "api-eventcompletion-0in3jfb18h",
+     "name": "EventCompletion",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-banipool-1lpzydx0la",
+     "name": "BaniPool",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-coinstats-0ruz0xj1q3",
+     "name": "CoinStats",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-sodax-1l6ymf51v5",
+     "name": "SODAX",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-checkvat-1ovsdz315c",
+     "name": "CheckVAT",
+     "category": "Data Validation"
+    },
+    {
+     "id": "api-qelka-1kqsage0po",
+     "name": "Qelka",
+     "category": "Data Validation"
+    },
+    {
+     "id": "api-12happy-1z0wkb70jh",
+     "name": "12happy",
+     "category": "Development"
+    },
+    {
+     "id": "api-enrichednow-04wq9ib0kz",
+     "name": "EnrichedNow",
+     "category": "Development"
+    },
+    {
+     "id": "api-qrlanza-1j6ifaq100",
+     "name": "QRlanza",
+     "category": "Development"
+    },
+    {
+     "id": "api-tool-chest-co-0g5zbkh0f8",
+     "name": "Tool Chest Co",
+     "category": "Development"
+    },
+    {
+     "id": "api-urlchart-0wyu87k06r",
+     "name": "UrlChart",
+     "category": "Development"
+    },
+    {
+     "id": "api-editpdf-tools-15g6amu0iv",
+     "name": "EditPDF Tools",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-makespdf-0ms4qjd068",
+     "name": "makesPDF",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-textoolsai-1f0wt6b1ju",
+     "name": "TexToolsAI",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-vendid-mrz-1ufmlh31ob",
+     "name": "VendID MRZ",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-mytempmail-1qrhpgr15a",
+     "name": "MyTempMail",
+     "category": "Email"
+    },
+    {
+     "id": "api-sendfinery-0jax2e41x4",
+     "name": "Sendfinery",
+     "category": "Email"
+    },
+    {
+     "id": "api-zerobounce-00xbis60f6",
+     "name": "ZeroBounce",
+     "category": "Email"
+    },
+    {
+     "id": "api-suumer-1gtmohl143",
+     "name": "Suumer",
+     "category": "Events"
+    },
+    {
+     "id": "api-descriptorapi-0syykao1oh",
+     "name": "DescriptorAPI",
+     "category": "Finance"
+    },
+    {
+     "id": "api-eu-etf-check-1ismu5315m",
+     "name": "EU ETF Check",
+     "category": "Finance"
+    },
+    {
+     "id": "api-fear-gauge-by-trifecta-signals-0omaxje1yf",
+     "name": "Fear Gauge by Trifecta Signals",
+     "category": "Finance"
+    },
+    {
+     "id": "api-investboard-public-calculators-0c0ihur00g",
+     "name": "Investboard Public Calculators",
+     "category": "Finance"
+    },
+    {
+     "id": "api-japan-alternative-data-edinet-04akbl70zk",
+     "name": "Japan Alternative Data (EDINET)",
+     "category": "Finance"
+    },
+    {
+     "id": "api-numbers-singapore-19b88011gm",
+     "name": "Numbers, Singapore",
+     "category": "Finance"
+    },
+    {
+     "id": "api-t21-0q9z1lh1wy",
+     "name": "T21",
+     "category": "Finance"
+    },
+    {
+     "id": "api-trifecta-oscillator-0v1xskv0h7",
+     "name": "Trifecta Oscillator",
+     "category": "Finance"
+    },
+    {
+     "id": "api-yieldterminal-pro-165frpi1ct",
+     "name": "YieldTerminal Pro",
+     "category": "Finance"
+    },
+    {
+     "id": "api-healthyfastfood-1oqklxx0hg",
+     "name": "HealthyFastFood",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-cubeyay-09a7w5x1p0",
+     "name": "Cubeyay",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-the-board-game-database-0nl2ooi0y6",
+     "name": "The Board Game Database",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-ipdatum-1dj11la0rx",
+     "name": "IPDatum",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-parseaddr-0c03r0212w",
+     "name": "ParseAddr",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-postalcr-0jebt5n0e6",
+     "name": "PostalCR",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-obrasgov-0dpd5sz1gw",
+     "name": "Obrasgov",
+     "category": "Government"
+    },
+    {
+     "id": "api-adapterspot-11di4pj0mq",
+     "name": "AdapterSpot",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-clipcloud-124i0w20o0",
+     "name": "ClipCloud",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-inferindex-1nohojn1pv",
+     "name": "InferIndex",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-justtranscribe-15nlgvv0ww",
+     "name": "JustTranscribe",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-llmtr-13l7lt6153",
+     "name": "LLMTR",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-nrouter-18f87zd1up",
+     "name": "nRouter",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "mcp-12happy-1t0k7dc0tz",
+     "name": "12happy",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-atwork-0i4qzkc0tg",
+     "name": "Atwork",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-cambio-uruguay-06hjlmt1uf",
+     "name": "Cambio Uruguay",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-cityon-0vea66k1qy",
+     "name": "CityOn",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-disban-0x0qatw0fh",
+     "name": "Disban",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-eu-etf-check-1d8pspu1xp",
+     "name": "EU ETF Check",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-geo-govoy-0zqjee70ws",
+     "name": "Geo Govoy",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-green-screen-memes-09tdppf0sj",
+     "name": "Green Screen Memes",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-hearthis-0w3hfyo033",
+     "name": "Hearthis",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-inferindex-mcp-1f1dxzz1r4",
+     "name": "InferIndex MCP",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-moedux-0jurn470gw",
+     "name": "Moedux",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-oil-and-miles-0epqanp0bd",
+     "name": "Oil & Miles",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-qelka-1ng1w2z0b8",
+     "name": "Qelka",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-qrlanza-1j6ifaq100",
+     "name": "QRlanza",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-socialtap-0dpmev90d4",
+     "name": "SocialTap",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-suumer-1cogwg01ya",
+     "name": "Suumer",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-the-board-game-database-1wzei7106c",
+     "name": "The Board Game Database",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-unblockingapi-07l0zz1093",
+     "name": "UnblockingAPI",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-waitlyze-11pvs1p1bx",
+     "name": "Waitlyze",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-zerobounce-0uuvr8s0lg",
+     "name": "ZeroBounce",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "api-hearthis-0ev6mb91yd",
+     "name": "Hearthis",
+     "category": "Music"
+    },
+    {
+     "id": "api-playscan-0jpaxki003",
+     "name": "PlayScan",
+     "category": "Music"
+    },
+    {
+     "id": "api-static-radio-1f5fvv8049",
+     "name": "Static Radio",
+     "category": "Music"
+    },
+    {
+     "id": "api-cropauth-07a71cn0db",
+     "name": "cropauth",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-errata-air-alerts-1mxcfrf0s4",
+     "name": "Errata Air Alerts",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-everyversion-1gvy28b0bd",
+     "name": "Everyversion",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-gpu-price-index-133cxbp1l8",
+     "name": "GPU Price Index",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-korea-real-estate-1ls01hz1mh",
+     "name": "Korea Real Estate",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-starport-1v2titv06v",
+     "name": "Starport",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-vps-scouter-03b11150jh",
+     "name": "VPS Scouter",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-epss-0aav6ku0ya",
+     "name": "EPSS",
+     "category": "Security"
+    },
+    {
+     "id": "api-compsapi-17md5yc1u3",
+     "name": "CompsAPI",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-prezzi-in-vista-15pipvz0y3",
+     "name": "Prezzi in Vista",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-ampost-1856glj1wc",
+     "name": "Ampost",
+     "category": "Social"
+    },
+    {
+     "id": "api-egc-tracker-0caqh7s0me",
+     "name": "EGC Tracker",
+     "category": "Social"
+    },
+    {
+     "id": "api-socialapi-08mf93i1oz",
+     "name": "SocialAPI",
+     "category": "Social"
+    },
+    {
+     "id": "api-socialtap-0488axg17a",
+     "name": "SocialTap",
+     "category": "Social"
+    },
+    {
+     "id": "api-sports-data-platform-0pvap510p4",
+     "name": "Sports Data Platform",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-gaduin-076ricp1cv",
+     "name": "GADUIN",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-census-ev-1v0a4zt1jg",
+     "name": "Census EV",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-oil-and-miles-0epqanp0bd",
+     "name": "Oil & Miles",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-tides-watch-1g9otd01nk",
+     "name": "tides.watch",
+     "category": "Weather"
+    }
+   ],
+   "removed": [
+    {
+     "id": "api-coinstats-03fxu0m0h3",
+     "name": "CoinStats",
+     "category": "Cryptocurrency"
+    }
+   ]
+  },
+  {
    "at": "2026-11-23T18:27:06.075Z",
    "commit": "9fb3bdb62643400aaebee03a2ecce0cd1ec934eb",
    "added": [

@@ -27,11 +27,11 @@ auth, and open the docs in a click.
 
 <!-- Refreshed by the weekly catalog sync (npm run sync:report). Edit outside the markers. -->
 <!-- this-week:start -->
-**2,489 APIs** and **61 MCP servers** across **53 categories**.
+**2,558 APIs** and **81 MCP servers** across **53 categories**.
 
-**Latest catalog update (2026-11-23):** 85 new. [DummyImg](https://eziodevio.github.io/ApiWall/apis/dummyimg/) · [Logoapi Favicons](https://eziodevio.github.io/ApiWall/apis/logoapi-favicons/) · [Frontegg](https://eziodevio.github.io/ApiWall/apis/frontegg/) · [SignOps](https://eziodevio.github.io/ApiWall/apis/signops/) · [Greek Mythology](https://eziodevio.github.io/ApiWall/apis/greek-mythology/) · [CEA Digital](https://eziodevio.github.io/ApiWall/apis/cea-digital/) · [LeadMerlin](https://eziodevio.github.io/ApiWall/apis/leadmerlin/) · [RegBase Japan Company Verification](https://eziodevio.github.io/ApiWall/apis/regbase-japan-company-verification/) and 77 more.
+**Latest catalog update (2026-11-30):** 90 new, 1 removed. [ColorID](https://eziodevio.github.io/ApiWall/apis/colorid/) · [Drint](https://eziodevio.github.io/ApiWall/apis/drint/) · [Carbium](https://eziodevio.github.io/ApiWall/apis/carbium/) · [OpenQuran](https://eziodevio.github.io/ApiWall/apis/openquran/) · [Sovereign Logos](https://eziodevio.github.io/ApiWall/apis/sovereign-logos/) · [Belfirm](https://eziodevio.github.io/ApiWall/apis/belfirm/) · [Hailtrades](https://eziodevio.github.io/ApiWall/apis/hailtrades/) · [EventCompletion](https://eziodevio.github.io/ApiWall/apis/eventcompletion/) and 82 more.
 
-**Docs links:** 2,334 of 2,551 reachable (217 not reachable since 2026-11-23; 19 newly unreachable, 11 working again).
+**Docs links:** 2,421 of 2,638 reachable (217 not reachable since 2026-11-30; 12 newly unreachable, 12 working again).
 
 [What's new](https://eziodevio.github.io/ApiWall/changes/) · [Stats](https://eziodevio.github.io/ApiWall/stats/) · [Starter packs](https://eziodevio.github.io/ApiWall/packs/)
 <!-- this-week:end -->

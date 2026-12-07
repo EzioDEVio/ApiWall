@@ -2,6 +2,369 @@
  "version": 1,
  "entries": [
   {
+   "at": "2026-12-07T19:53:40.244Z",
+   "commit": "6c553827338b609c462dc8142cd689631c66eb92",
+   "added": [
+    {
+     "id": "api-jamframe-0fx6v6d0oa",
+     "name": "JamFrame",
+     "category": "Art & Design"
+    },
+    {
+     "id": "api-freerpc-0z9ay6g09n",
+     "name": "FreeRPC",
+     "category": "Blockchain"
+    },
+    {
+     "id": "api-bible-verse-1o1zenh016",
+     "name": "Bible Verse",
+     "category": "Books"
+    },
+    {
+     "id": "api-deedz-02kbu9i0m8",
+     "name": "Deedz",
+     "category": "Business"
+    },
+    {
+     "id": "api-einvoice-engine-0qhs6to1v0",
+     "name": "EInvoice Engine",
+     "category": "Business"
+    },
+    {
+     "id": "api-amlichvietnam-1k3rekr0m4",
+     "name": "AmLichVietNam",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-checkiday-national-holiday-0egux6u0c8",
+     "name": "Checkiday - National Holiday",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-coinbell-07lrwv310m",
+     "name": "Coinbell",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-leverage-ceiling-05pfwrj0xp",
+     "name": "Leverage Ceiling",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-crozax-0adtn690kn",
+     "name": "CROZAX",
+     "category": "Currency Exchange"
+    },
+    {
+     "id": "api-cloudbrowser-0q7vk261k1",
+     "name": "Cloudbrowser",
+     "category": "Development"
+    },
+    {
+     "id": "api-nameocean-whois-0a5enio0b0",
+     "name": "NameOcean WHOIS",
+     "category": "Development"
+    },
+    {
+     "id": "api-qrcode-alligator-0126nwd0a6",
+     "name": "QRCode Alligator",
+     "category": "Development"
+    },
+    {
+     "id": "api-whatsdownnow-1o1pxvg0q0",
+     "name": "WhatsDownNow",
+     "category": "Development"
+    },
+    {
+     "id": "api-smart-image-enhancement-08iofwi0wh",
+     "name": "Smart Image Enhancement",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-webcite-0gb2rki1xj",
+     "name": "Webcite",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-email-verifier-0k97l81054",
+     "name": "Email Verifier",
+     "category": "Email"
+    },
+    {
+     "id": "api-bank-data-14ogz2i1io",
+     "name": "Bank Data",
+     "category": "Finance"
+    },
+    {
+     "id": "api-hai-composite-073qpqf0uj",
+     "name": "HAI Composite",
+     "category": "Finance"
+    },
+    {
+     "id": "api-sldx-1eytl4a0jt",
+     "name": "SLDX",
+     "category": "Finance"
+    },
+    {
+     "id": "api-tax-data-0vkumz31gm",
+     "name": "Tax Data",
+     "category": "Finance"
+    },
+    {
+     "id": "api-clipparse-1ove73f04e",
+     "name": "ClipParse",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-prijsprofeet-0a4x74s0uu",
+     "name": "PrijsProfeet",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-activityforge-0o4kcke0l6",
+     "name": "ActivityForge",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-rustbuddy-00rdfpc0st",
+     "name": "RustBuddy",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-geloky-1f791if1wz",
+     "name": "Geloky",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-geoiphub-1c0ymoc1hw",
+     "name": "GeoIPHub",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-ipidb-0v4l8f60h8",
+     "name": "IPIDB",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-which-district-india-1yber7a023",
+     "name": "Which District India",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-india-gi-tags-0uqmitq1r4",
+     "name": "India GI Tags",
+     "category": "Government"
+    },
+    {
+     "id": "api-trtcompare-0ju6ley172",
+     "name": "TRTcompare",
+     "category": "Health"
+    },
+    {
+     "id": "api-jobsglitch-00n7c6j14g",
+     "name": "JobsGlitch",
+     "category": "Jobs"
+    },
+    {
+     "id": "api-autelica-capture-qa-1qxqwjn00x",
+     "name": "Autelica Capture QA",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-fish-audio-0gnsrv214c",
+     "name": "Fish Audio",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-teamorouter-0knhh2o03n",
+     "name": "TeamoRouter",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "mcp-european-financial-data-12zb2ld1y0",
+     "name": "European Financial Data",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-filestack-mcp-125ks581u0",
+     "name": "Filestack MCP",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-iquota-1lymfwl1ci",
+     "name": "iQuota",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-jamframe-mcp-0ttqu9m1g0",
+     "name": "JamFrame MCP",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-nameocean-0kwjg2l00o",
+     "name": "NameOcean",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-pom-labs-1ft5vik115",
+     "name": "Pom Labs",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-sldx-1gwi1ru0ow",
+     "name": "SLDX",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-trtcompare-0ju6ley172",
+     "name": "TRTcompare",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "api-lyricsfeast-charts-0za12id1ak",
+     "name": "LyricsFeast Charts",
+     "category": "Music"
+    },
+    {
+     "id": "api-pc28-1xlynuk0ug",
+     "name": "PC28",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-petrolcast-1rszg5o03e",
+     "name": "PetrolCast",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-stk-08nth921sp",
+     "name": "STK",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-namecheck-1l9hrpr19z",
+     "name": "NameCheck",
+     "category": "Patent"
+    },
+    {
+     "id": "api-proweblook-1a2zal70u9",
+     "name": "ProWebLook",
+     "category": "Phone"
+    },
+    {
+     "id": "api-image-upload-08q6fui0bh",
+     "name": "Image Upload",
+     "category": "Photography"
+    },
+    {
+     "id": "api-agent-flight-recorder-0w8gk8p021",
+     "name": "Agent Flight Recorder",
+     "category": "Security"
+    },
+    {
+     "id": "api-boundaryvault-1nvr0i21qm",
+     "name": "BoundaryVault",
+     "category": "Security"
+    },
+    {
+     "id": "api-checkleaked-0haon1918o",
+     "name": "CheckLeaked",
+     "category": "Security"
+    },
+    {
+     "id": "api-mandateguard-1po8pgm1kj",
+     "name": "MandateGuard",
+     "category": "Security"
+    },
+    {
+     "id": "api-rogue-agent-defense-1ypg1wb1d9",
+     "name": "Rogue-Agent Defense",
+     "category": "Security"
+    },
+    {
+     "id": "api-trustgate-1r12bwa1jv",
+     "name": "TrustGate",
+     "category": "Security"
+    },
+    {
+     "id": "api-groundsocial-0coq9aa1f3",
+     "name": "Groundsocial",
+     "category": "Social"
+    },
+    {
+     "id": "api-handles-1uiekq81ah",
+     "name": "Handles",
+     "category": "Social"
+    },
+    {
+     "id": "api-korean-league-standings-06xsmnv07w",
+     "name": "Korean League Standings",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-slopcheck-0me8yb70yj",
+     "name": "SlopCheck",
+     "category": "Text Analysis"
+    },
+    {
+     "id": "api-cdl-waypoint-0zygxhq1er",
+     "name": "CDL Waypoint",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-rush-hour-planner-15uhcsx13x",
+     "name": "Rush Hour Planner",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-travelino-19s25ui16q",
+     "name": "Travelino",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-tubepull-1rev1to05m",
+     "name": "TubePull",
+     "category": "Video"
+    },
+    {
+     "id": "api-global-weather-0c4yju80cb",
+     "name": "Global Weather",
+     "category": "Weather"
+    },
+    {
+     "id": "api-meteosource-1kd8wkg1hp",
+     "name": "Meteosource",
+     "category": "Weather"
+    }
+   ],
+   "removed": [
+    {
+     "id": "api-checkiday-national-holiday-0y2nges0ie",
+     "name": "Checkiday - National Holiday",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-smart-image-enhancement-02a6h871vf",
+     "name": "Smart Image Enhancement",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-bank-data-00pst200hd",
+     "name": "Bank Data",
+     "category": "Finance"
+    },
+    {
+     "id": "api-tax-data-1we0kme0an",
+     "name": "Tax Data",
+     "category": "Finance"
+    },
+    {
+     "id": "api-image-upload-12grb14189",
+     "name": "Image Upload",
+     "category": "Photography"
+    }
+   ]
+  },
+  {
    "at": "2026-11-30T19:28:50.847Z",
    "commit": "471427e76857d584a8e4ee5aaaa74105d4b6ca25",
    "added": [

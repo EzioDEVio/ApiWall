@@ -1,11 +1,11 @@
 {
  "version": 1,
- "checkedAt": "2026-11-30T19:33:11.935Z",
- "checked": 2638,
+ "checkedAt": "2026-12-07T20:00:58.907Z",
+ "checked": 2694,
  "unreachable": {
   "api-a-biblia-digital-0tal4kw0m3": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "server error (HTTP 503)"
+   "reason": "domain not found"
   },
   "api-aether-x-port-congestion-1vxhon1017": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -55,10 +55,6 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
-  "api-binaryedge-0wwbau50mf": {
-   "since": "2026-10-18T18:33:32.405Z",
-   "reason": "page not found (HTTP 404)"
-  },
   "api-bitcoinaverage-1cenv2a081": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "timed out"
@@ -93,7 +89,7 @@
   },
   "api-british-national-bibliography-0s8f61q13g": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "could not connect"
+   "reason": "timed out"
   },
   "api-bugsnax-0z55luq123": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -102,10 +98,6 @@
   "api-canadian-football-league-cfl-0ey65p107q": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
-  },
-  "api-careerjet-0h1tcqn0br": {
-   "since": "2026-11-23T18:31:56.623Z",
-   "reason": "timed out"
   },
   "api-catalogopolis-0dczru4042": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -159,9 +151,13 @@
    "since": "2026-11-09T16:05:05.756Z",
    "reason": "server error (HTTP 503)"
   },
+  "api-coronavirus-0nnyyp00hm": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 503)"
+  },
   "api-countapi-0biibgy0wc": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-covid-19-datenhub-1o30ev51a1": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -179,12 +175,20 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "connection refused"
   },
+  "api-crypto-vision-1rhbtlv1cw": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "page not found (HTTP 404)"
+  },
   "api-cryptomarket-1ypoeeh1a3": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
   "api-cryptonator-0bayoej1m9": {
    "since": "2026-10-18T18:33:32.405Z",
+   "reason": "timed out"
+  },
+  "api-dabloons-0xsmsj11i2": {
+   "since": "2026-12-07T20:00:58.907Z",
    "reason": "domain not found"
   },
   "api-dagpi-0kgwtvq02k": {
@@ -227,6 +231,10 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
+  "api-fakejson-04vifc41c9": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "timed out"
+  },
   "api-festivo-public-holidays-0f84pjo047": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
@@ -259,6 +267,10 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
+  "api-funding-signals-14gj9d0022": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 503)"
+  },
   "api-geodata-gov-gr-1n7tbvr01i": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "could not connect"
@@ -266,10 +278,6 @@
   "api-geokeo-0o6wrqi1xk": {
    "since": "2026-11-30T19:33:11.935Z",
    "reason": "timed out"
-  },
-  "api-getping-04kjqd71tl": {
-   "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
   },
   "api-gfycat-1stnplo1pq": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -281,11 +289,11 @@
   },
   "api-gitter-0srkkb61sg": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-glitterly-0tx5ryt1dq": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "server error (HTTP 525)"
+   "reason": "timed out"
   },
   "api-goldbean-1cy3j7b160": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -357,7 +365,7 @@
   },
   "api-is-this-site-down-1fv2eey0vm": {
    "since": "2026-11-23T18:31:56.623Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-istanbul-ibb-open-data-0dup3un04k": {
    "since": "2026-11-09T16:05:05.756Z",
@@ -373,7 +381,7 @@
   },
   "api-jservice-1v61skf19g": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "connection dropped"
+   "reason": "timed out"
   },
   "api-juju-0w9nj7f0ql": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -390,6 +398,10 @@
   "api-kiprio-translate-15g4p4r19r": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 410)"
+  },
+  "api-kitsu-11i7eje1gq": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 502)"
   },
   "api-kmalservico-gold-price-dataset-0sxtmy41o9": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -423,9 +435,13 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
+  "api-lyrics-ovh-1v3wllw1ty": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "timed out"
+  },
   "api-mac-address-vendor-lookup-17rcmsi1jc": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "server error (HTTP 521)"
+   "reason": "timed out"
   },
   "api-malwagon-062p9i50y3": {
    "since": "2026-11-10T17:29:41.168Z",
@@ -435,21 +451,21 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
+  "api-markerapi-0pstr2w063": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 521)"
+  },
   "api-meltema-1narxn418s": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "security certificate problem"
+   "reason": "timed out"
   },
   "api-mercury-033t14x11z": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
-  "api-metaphorsum-0y2cxoi1rz": {
-   "since": "2026-11-09T16:05:05.756Z",
-   "reason": "server error (HTTP 502)"
-  },
   "api-mocky-1p8agoy05p": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "security certificate problem"
+   "reason": "timed out"
   },
   "api-mojang-1upso8c00t": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -474,6 +490,10 @@
   "api-national-grid-eso-19arpvo1on": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
+  },
+  "api-nexchange-1anh2ey1qy": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 502)"
   },
   "api-noctua-1f8ufdh1pe": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -501,7 +521,7 @@
   },
   "api-octocrawl-18gxq4i1l6": {
    "since": "2026-11-30T19:33:11.935Z",
-   "reason": "server error (HTTP 503)"
+   "reason": "timed out"
   },
   "api-odweather-0f1g5g01dd": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -511,9 +531,13 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
+  "api-open-government-argentina-1m133mh04n": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "timed out"
+  },
   "api-open-government-india-1mgsi360x3": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "could not connect"
+   "reason": "timed out"
   },
   "api-open-government-lithuania-1x5ukak0v4": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -531,6 +555,10 @@
    "since": "2026-11-23T18:31:56.623Z",
    "reason": "could not connect"
   },
+  "api-opensensemap-1mmntm11fw": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 503)"
+  },
   "api-openvisionapi-1y7o6j8181": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "timed out"
@@ -543,9 +571,13 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
+  "api-pantry-0t1s0s41ex": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "server error (HTTP 503)"
+  },
   "api-pdffleet-1azqqqe1xz": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "server error (HTTP 502)"
+   "reason": "timed out"
   },
   "api-pdfrender-174lnzk0eh": {
    "since": "2026-11-23T18:31:56.623Z",
@@ -565,7 +597,7 @@
   },
   "api-pm25-in-1smmfvt16m": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "connection dropped"
+   "reason": "timed out"
   },
   "api-pocket-13qw77f0kf": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -581,7 +613,7 @@
   },
   "api-proxykingdom-08lms6w004": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-publicdatahub-1k4s1p00k2": {
    "since": "2026-11-23T18:31:56.623Z",
@@ -617,7 +649,7 @@
   },
   "api-random-data-1v618vy18i": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-random-stuff-1neetix169": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -627,16 +659,8 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
-  "api-resmush-it-1kd5ynu0rb": {
-   "since": "2026-11-10T17:29:41.168Z",
-   "reason": "could not connect"
-  },
   "api-roadgoat-cities-1el9l810wl": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "timed out"
-  },
-  "api-robohash-0901agf12x": {
-   "since": "2026-11-30T19:33:11.935Z",
    "reason": "timed out"
   },
   "api-rustybeer-1bj8nel1yt": {
@@ -647,25 +671,13 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
-  "api-sampuli-1filb611rn": {
-   "since": "2026-11-09T16:05:05.756Z",
-   "reason": "server error (HTTP 503)"
-  },
   "api-sentiment-analysis-1kfo0pv0sg": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
-  },
-  "api-shibe-online-0961vnn14v": {
-   "since": "2026-10-18T18:33:32.405Z",
-   "reason": "connection dropped"
+   "reason": "timed out"
   },
   "api-short-link-1jleri71l0": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
-  },
-  "api-shrtlnk-1vf1ox61kv": {
-   "since": "2026-11-23T18:31:56.623Z",
-   "reason": "domain not found"
   },
   "api-signaliz-1mz1vjs0ls": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -701,6 +713,10 @@
   },
   "api-suredbits-1qglnxn0a1": {
    "since": "2026-10-18T18:33:32.405Z",
+   "reason": "timed out"
+  },
+  "api-suumer-1gtmohl143": {
+   "since": "2026-12-07T20:00:58.907Z",
    "reason": "timed out"
   },
   "api-systembolaget-11yyg6a15y": {
@@ -751,10 +767,6 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
-  "api-tilla-0988t8l02l": {
-   "since": "2026-11-30T19:33:11.935Z",
-   "reason": "server error (HTTP 530)"
-  },
   "api-tinify-dev-1e6hen30h7": {
    "since": "2026-11-30T19:33:11.935Z",
    "reason": "page not found (HTTP 404)"
@@ -763,13 +775,13 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
   },
-  "api-totalshiftleft-sandbox-0254dl70d1": {
-   "since": "2026-11-30T19:33:11.935Z",
-   "reason": "could not connect"
-  },
   "api-traileraddict-0t09nkw1kv": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
+  },
+  "api-transport-for-budapest-hungary-0npwwpu0nj": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "timed out"
   },
   "api-transport-for-denver-us-0piei8m0wz": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -807,6 +819,14 @@
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "page not found (HTTP 404)"
   },
+  "api-vaultx-09osf8j0uh": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "security certificate problem"
+  },
+  "api-verif-entreprise-fr-1fvgs4a1l7": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "page not found (HTTP 404)"
+  },
   "api-verifier-0sdbr9w1xt": {
    "since": "2026-10-18T18:33:32.405Z",
    "reason": "domain not found"
@@ -825,7 +845,7 @@
   },
   "api-walltime-0d7t8lt184": {
    "since": "2026-10-18T18:33:32.405Z",
-   "reason": "domain not found"
+   "reason": "timed out"
   },
   "api-wandbox-0y87q5l1y4": {
    "since": "2026-10-18T18:33:32.405Z",
@@ -842,6 +862,10 @@
   "api-wheelwise-19tzys9028": {
    "since": "2026-11-09T16:05:05.756Z",
    "reason": "page not found (HTTP 404)"
+  },
+  "api-which-district-india-1yber7a023": {
+   "since": "2026-12-07T20:00:58.907Z",
+   "reason": "domain not found"
   },
   "api-xmath-0naberg0hz": {
    "since": "2026-10-18T18:33:32.405Z",

@@ -4,10 +4,16 @@ name: Auto-merge
 # same major version) as soon as CI and Lighthouse are both green on their latest commit, then
 # starts the Pages deploy. The rules are in scripts/auto-merge.mjs. Everything else, including
 # major updates and anything with a failing check, waits for a person or the weekly upkeep agent.
+# Checks that the sync and Requests workflows start with the workflow token never fire
+# workflow_run (GitHub does not chain token-started runs), so an hourly run also looks at every
+# open github-actions[bot] pull request.
 on:
   workflow_run:
     workflows: [CI, Lighthouse]
     types: [completed]
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,12 +22,12 @@ permissions:
   checks: read
 
 concurrency:
-  group: auto-merge-${{ github.event.workflow_run.head_sha }}
+  group: auto-merge-${{ github.event.workflow_run.head_sha || 'scan' }}
   cancel-in-progress: false
 
 jobs:
   merge:
-    if: (github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'workflow_dispatch') && github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || ((github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'workflow_dispatch') && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     steps:
       # Checks out main (this repository's own script), never the pull request's code.

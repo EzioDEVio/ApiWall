@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 // @ts-expect-error -- plain ES module script without type declarations
-import { decide, dependabotBumps, isSafeBump, REQUIRED_CHECKS } from "../../scripts/auto-merge.mjs";
+import { decide, dependabotBumps, isSafeBump, REQUIRED_CHECKS, scheduledCandidates } from "../../scripts/auto-merge.mjs";
 
 const green = (REQUIRED_CHECKS as string[]).map((name) => ({ name, status: "completed", conclusion: "success", started_at: "2026-10-19T10:00:00Z" }));
 const sync = { state: "open", draft: false, base: { ref: "main" }, user: { login: "github-actions[bot]" }, head: { ref: "chore/catalog-sync" }, mergeable: true, body: "" };
@@ -58,5 +58,18 @@ describe("auto-merge rules", () => {
     expect(decide(bot("Updates `a` from 1.0.0 to 1.1.0\nUpdates `b` from 2.0.0 to 3.0.0\n"), deps, green).merge).toBe(false);
     expect(decide(bot("no versions here"), deps, green).merge).toBe(false);
     expect(decide(bot("Updates `a` from 1.0.0 to 1.1.0\n"), [...deps, "app/page.tsx"], green).merge).toBe(false);
+  });
+  it("on a schedule, looks only at open pull requests the workflow token opened", () => {
+    const request = { ...sync, number: 2, head: { ref: "request/12" } };
+    const prs = [
+      { ...sync, number: 1 },
+      request,
+      { ...sync, number: 3, draft: true },
+      { ...sync, number: 4, state: "closed" },
+      { ...bot("Updates `a` from 1.0.0 to 1.1.0\n"), number: 5 },
+      { ...sync, number: 6, user: { login: "someone" } },
+      { ...sync, number: 7, base: { ref: "other" } },
+    ];
+    expect(scheduledCandidates(prs).map((p: { number: number }) => p.number)).toEqual([1, 2]);
   });
 });

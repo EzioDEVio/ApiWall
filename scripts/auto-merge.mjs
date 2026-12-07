@@ -1,5 +1,8 @@
 // Merges routine bot pull requests once every check on them is green. Run by
-// .github/workflows/auto-merge.yml after CI or Lighthouse finishes on a pull request.
+// .github/workflows/auto-merge.yml after CI or Lighthouse finishes on a pull request, and on a
+// schedule: checks started with the workflow token (the sync and request pull requests) do not
+// fire workflow_run, so the scheduled run (no HEAD_SHA) looks at every open github-actions[bot]
+// pull request instead.
 //
 // Merged automatically (and only these):
 //   - the weekly catalog sync (github-actions[bot], branch chore/catalog-sync) when it only
@@ -86,11 +89,17 @@ export function decide(pr, files, checks, behindBy = 0) {
   return { merge: true };
 }
 
+/** Open pull requests a scheduled run should look at: those opened by the workflow token. */
+export function scheduledCandidates(prs) {
+  return prs.filter((p) => p.state === "open" && !p.draft && p.user?.login === "github-actions[bot]" && p.base?.ref === "main");
+}
+
 async function main() {
   const token = process.env.GH_TOKEN;
   const repo = process.env.GITHUB_REPOSITORY;
-  const sha = process.env.HEAD_SHA;
-  if (!token || !repo || !/^[0-9a-f]{40}$/.test(sha ?? "")) throw new Error("GH_TOKEN, GITHUB_REPOSITORY and HEAD_SHA are required");
+  const headSha = process.env.HEAD_SHA ?? "";
+  if (!token || !repo) throw new Error("GH_TOKEN and GITHUB_REPOSITORY are required");
+  if (headSha && !/^[0-9a-f]{40}$/.test(headSha)) throw new Error("HEAD_SHA must be a full commit SHA");
   const api = async (path, init = {}) => {
     const res = await fetch(`https://api.github.com/repos/${repo}${path}`, {
       ...init,
@@ -100,9 +109,22 @@ async function main() {
     return res.status === 204 ? null : res.json();
   };
 
-  const prs = (await api(`/commits/${sha}/pulls`)).filter((p) => p.state === "open" && p.head.sha === sha);
-  if (!prs.length) return console.log("No open pull request has this commit as its head; nothing to do.");
-  for (const listed of prs) {
+  let targets;
+  if (headSha) {
+    targets = (await api(`/commits/${headSha}/pulls`)).filter((p) => p.state === "open" && p.head.sha === headSha);
+    if (!targets.length) return console.log("No open pull request has this commit as its head; nothing to do.");
+  } else {
+    targets = scheduledCandidates(await api(`/pulls?state=open&per_page=100`));
+    if (!targets.length) return console.log("Scheduled run: no open github-actions[bot] pull request; nothing to do.");
+  }
+  let merged = false;
+  for (const listed of targets) {
+    const sha = listed.head.sha;
+    // After a merge here, the remaining pull requests are behind main and are being rebuilt.
+    if (merged) {
+      console.log(`#${listed.number} stays open: main just moved, so it is being rebuilt first.`);
+      continue;
+    }
     let pr = await api(`/pulls/${listed.number}`);
     for (let i = 0; pr.mergeable === null && i < 5; i++) {
       await new Promise((r) => setTimeout(r, 3000)); // GitHub computes mergeability in the background
@@ -127,6 +149,7 @@ async function main() {
     // `sha` makes GitHub refuse the merge if anything was pushed after these checks ran.
     await api(`/pulls/${pr.number}/merge`, { method: "PUT", body: JSON.stringify({ sha, merge_method: "squash" }) });
     console.log(`Merged #${pr.number}: ${pr.title}`);
+    merged = true;
     try {
       await api(`/git/refs/heads/${encodeURIComponent(pr.head.ref).replace(/%2F/g, "/")}`, { method: "DELETE" });
     } catch (e) {

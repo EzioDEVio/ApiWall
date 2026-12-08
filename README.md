@@ -27,11 +27,11 @@ auth, and open the docs in a click.
 
 <!-- Refreshed by the weekly catalog sync (npm run sync:report). Edit outside the markers. -->
 <!-- this-week:start -->
-**2,558 APIs** and **81 MCP servers** across **53 categories**.
+**2,611 APIs** and **89 MCP servers** across **53 categories**.
 
-**Latest catalog update (2026-11-30):** 90 new, 1 removed. [ColorID](https://eziodevio.github.io/ApiWall/apis/colorid/) · [Drint](https://eziodevio.github.io/ApiWall/apis/drint/) · [Carbium](https://eziodevio.github.io/ApiWall/apis/carbium/) · [OpenQuran](https://eziodevio.github.io/ApiWall/apis/openquran/) · [Sovereign Logos](https://eziodevio.github.io/ApiWall/apis/sovereign-logos/) · [Belfirm](https://eziodevio.github.io/ApiWall/apis/belfirm/) · [Hailtrades](https://eziodevio.github.io/ApiWall/apis/hailtrades/) · [EventCompletion](https://eziodevio.github.io/ApiWall/apis/eventcompletion/) and 82 more.
+**Latest catalog update (2026-12-07):** 66 new, 5 removed. [JamFrame](https://eziodevio.github.io/ApiWall/apis/jamframe/) · [FreeRPC](https://eziodevio.github.io/ApiWall/apis/freerpc/) · [Bible Verse](https://eziodevio.github.io/ApiWall/apis/bible-verse/) · [Deedz](https://eziodevio.github.io/ApiWall/apis/deedz/) · [EInvoice Engine](https://eziodevio.github.io/ApiWall/apis/einvoice-engine/) · [AmLichVietNam](https://eziodevio.github.io/ApiWall/apis/amlichvietnam/) · [Checkiday - National Holiday](https://eziodevio.github.io/ApiWall/apis/checkiday-national-holiday/) · [Coinbell](https://eziodevio.github.io/ApiWall/apis/coinbell/) and 58 more.
 
-**Docs links:** 2,421 of 2,638 reachable (217 not reachable since 2026-11-30; 12 newly unreachable, 12 working again).
+**Docs links:** 2,471 of 2,694 reachable (223 not reachable since 2026-12-07; 17 newly unreachable, 11 working again).
 
 [What's new](https://eziodevio.github.io/ApiWall/changes/) · [Stats](https://eziodevio.github.io/ApiWall/stats/) · [Starter packs](https://eziodevio.github.io/ApiWall/packs/)
 <!-- this-week:end -->

@@ -76,6 +76,16 @@ describe("command palette", () => {
     const fav = paletteGroups("favourites", entries, cats, actions).find((x) => x.name === "Actions")!;
     expect(fav.items.map((i) => i.label)).toEqual(["Show saved APIs"]);
   });
+  it("puts an action first when its name has every word and no API name does, even if a description matches", () => {
+    const fake = { ...entries[0]!, id: "api-fake-theme", name: "Icon fetcher", description: "Icons with light/dark theme colors", search: "icon fetcher icons with light/dark theme colors" };
+    const g = paletteGroups("dark theme", [fake, ...entries], cats, actions);
+    expect(g.find((x) => x.name === "APIs")?.items.map((i) => i.label)).toContain("Icon fetcher");
+    expect(g[0]!.name).toBe("Actions");
+    expect(g[0]!.items[0]!.label).toBe("Use the dark theme");
+    // An API whose name matches still comes before the action.
+    const named = { ...fake, id: "api-fake-dark", name: "Dark Theme API", search: "dark theme api" };
+    expect(paletteGroups("dark theme", [named, ...entries], cats, actions)[0]!.name).toBe("APIs");
+  });
   it("returns nothing for gibberish", () => {
     expect(paletteGroups("zzqqxxnotathing", entries, cats, actions)).toEqual([]);
   });

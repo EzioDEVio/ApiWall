@@ -25,8 +25,10 @@ const LIMITS = { api: 6, category: 4, action: 6 };
 /**
  * Results for the Ctrl+K palette. With no query it lists the actions. With a query it
  * finds APIs (ranked like the search suggestions, across the whole catalog), categories
- * whose names contain every word, and matching actions. An action whose name starts with
- * the query is listed first, so "saved" or "list" go straight to the action.
+ * whose names contain every word, and matching actions. An action is listed first when its
+ * name starts with the query ("saved", "list"), or when its name contains every word and no
+ * API's name does: "dark theme" goes to the theme action even if an API's description
+ * mentions a dark theme, while "openai" still opens the API.
  */
 export function paletteGroups(q: string, entries: Entry[], categories: { slug: string; name: string; count: number }[], actions: PaletteAction[]): PaletteGroup[] {
   const terms = searchTerms(q);
@@ -48,7 +50,8 @@ export function paletteGroups(q: string, entries: Entry[], categories: { slug: s
 
   const groups: PaletteGroup[] = [];
   const phrase = terms.join(" ");
-  const actionFirst = acts.some((a) => a.label.toLowerCase().startsWith(phrase));
+  const apiNameMatch = apis.some((a) => has(a.label));
+  const actionFirst = acts.some((a) => a.label.toLowerCase().startsWith(phrase) || (!apiNameMatch && has(a.label)));
   if (actionFirst && acts.length) groups.push({ name: "Actions", items: acts });
   if (apis.length) groups.push({ name: "APIs", items: apis });
   if (cats.length) groups.push({ name: "Categories", items: cats });

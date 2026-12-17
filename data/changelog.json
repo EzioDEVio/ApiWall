@@ -2,6 +2,483 @@
  "version": 1,
  "entries": [
   {
+   "at": "2026-12-17T15:35:12.957Z",
+   "commit": "b1ac4b9bf2c238d90c75fd59a1967a019d92ea65",
+   "added": [
+    {
+     "id": "api-dog-image-0mio4640wx",
+     "name": "Dog Image",
+     "category": "Animals"
+    },
+    {
+     "id": "api-anibg-0b6ri3s17y",
+     "name": "AniBG",
+     "category": "Anime"
+    },
+    {
+     "id": "api-one-piece-1abm5i50u0",
+     "name": "One Piece",
+     "category": "Anime"
+    },
+    {
+     "id": "api-favicons-1ekzk701c2",
+     "name": "favicons",
+     "category": "Art & Design"
+    },
+    {
+     "id": "api-al-montaka-0fpk4h11b9",
+     "name": "Al Montaka",
+     "category": "Books"
+    },
+    {
+     "id": "api-bayan-al-islam-0g3lmnb12o",
+     "name": "Bayan Al-Islam",
+     "category": "Books"
+    },
+    {
+     "id": "api-islamhouse-1i1ghmd0ae",
+     "name": "IslamHouse",
+     "category": "Books"
+    },
+    {
+     "id": "api-quranenc-0wxrqp103b",
+     "name": "QuranEnc",
+     "category": "Books"
+    },
+    {
+     "id": "api-govseer-1xg50d70af",
+     "name": "Govseer",
+     "category": "Business"
+    },
+    {
+     "id": "api-kontoros-1o0vzju00u",
+     "name": "Kontoros",
+     "category": "Business"
+    },
+    {
+     "id": "api-markets-open-19wuohe0em",
+     "name": "Markets Open",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-publicholidayseu-1vravt01dy",
+     "name": "PublicHolidaysEU",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-us-holiday-reference-05mv2od0im",
+     "name": "US Holiday Reference",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-chaink9-1x8tdsa1ru",
+     "name": "ChainK9",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-crypto-cycle-index-0fpwoll1v8",
+     "name": "Crypto Cycle Index",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-perpguard-07a82eo09t",
+     "name": "PerpGuard",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-tronenergyfrog-1hdd8qw15k",
+     "name": "TronEnergyFrog",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-base64hub-103rvgh1bq",
+     "name": "base64hub",
+     "category": "Development"
+    },
+    {
+     "id": "api-common-crawl-0wc0j2l02z",
+     "name": "Common Crawl",
+     "category": "Development"
+    },
+    {
+     "id": "api-horizon-pulse-0snnlbw08s",
+     "name": "Horizon Pulse",
+     "category": "Development"
+    },
+    {
+     "id": "api-json-diff-0vqtsit0d5",
+     "name": "JSON Diff",
+     "category": "Development"
+    },
+    {
+     "id": "api-project-noosphere-160j23w0h3",
+     "name": "Project Noosphere",
+     "category": "Development"
+    },
+    {
+     "id": "api-remotedraw-16221vl1cj",
+     "name": "RemoteDraw",
+     "category": "Development"
+    },
+    {
+     "id": "api-searchapi-10liygv0mu",
+     "name": "SearchApi",
+     "category": "Development"
+    },
+    {
+     "id": "api-serpent-1aqwxjy139",
+     "name": "Serpent",
+     "category": "Development"
+    },
+    {
+     "id": "api-some-systems-operational-09ejscb1h5",
+     "name": "Some Systems Operational",
+     "category": "Development"
+    },
+    {
+     "id": "api-open-dictionary-0a31tmm1ob",
+     "name": "Open Dictionary",
+     "category": "Dictionaries"
+    },
+    {
+     "id": "api-docmint-102nqt803w",
+     "name": "DocMint",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-bouncelayer-07pjnq80mp",
+     "name": "BounceLayer",
+     "category": "Email"
+    },
+    {
+     "id": "api-fake-email-05bq7sg0jo",
+     "name": "Fake Email",
+     "category": "Email"
+    },
+    {
+     "id": "api-transmitly-16o60is0k8",
+     "name": "Transmitly",
+     "category": "Email"
+    },
+    {
+     "id": "api-giggletime-037z6690c9",
+     "name": "GiggleTime",
+     "category": "Entertainment"
+    },
+    {
+     "id": "api-sabaki-dance-10d69f917d",
+     "name": "Sabaki Dance",
+     "category": "Events"
+    },
+    {
+     "id": "api-narwhal-0u04xjs0ie",
+     "name": "Narwhal",
+     "category": "Finance"
+    },
+    {
+     "id": "api-pipatlas-01ue8290bs",
+     "name": "PipAtlas",
+     "category": "Finance"
+    },
+    {
+     "id": "api-zahab-today-1bc5ynd0pm",
+     "name": "Zahab Today",
+     "category": "Finance"
+    },
+    {
+     "id": "api-medhya-recipes-0i0tgrz10s",
+     "name": "Medhya Recipes",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-vietnamese-food-0hv4mp70fg",
+     "name": "Vietnamese Food",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-whatmoved-1402v1x0mt",
+     "name": "WhatMoved",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-hytaleone-0d99n2n0ix",
+     "name": "HytaleONE",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-mc-status-10em5br1h9",
+     "name": "MC-Status",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-newminecraftservers-1bd1obv1sg",
+     "name": "NewMinecraftServers",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-serverroam-1g10xs501s",
+     "name": "ServerRoam",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-zenless-zone-zero-codes-0mpoqdr0ki",
+     "name": "Zenless Zone Zero Codes",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-geocoding-info-1ebv3lw1ai",
+     "name": "Geocoding Info",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-whatismyiper-05c0ukj1g2",
+     "name": "WhatIsMyIPer",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-freetender-0k9kysm1wp",
+     "name": "FreeTender",
+     "category": "Government"
+    },
+    {
+     "id": "api-registry-pages-1nxgjyc0z4",
+     "name": "Registry Pages",
+     "category": "Government"
+    },
+    {
+     "id": "api-sam-gov-1oaeejb0kz",
+     "name": "SAM Gov",
+     "category": "Government"
+    },
+    {
+     "id": "api-reachout-05xx59003q",
+     "name": "Reachout",
+     "category": "Health"
+    },
+    {
+     "id": "api-wimsta-formula-registry-0wh3zs91w6",
+     "name": "WIMSTA Formula Registry",
+     "category": "Health"
+    },
+    {
+     "id": "api-skillzdunya-0e3zkz21j5",
+     "name": "SkillzDunya",
+     "category": "Jobs"
+    },
+    {
+     "id": "api-paraloncloud-gpu-prices-11hj30x0vg",
+     "name": "ParalonCloud GPU Prices",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-trustedrouter-1yzya5q0x1",
+     "name": "TrustedRouter",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-voicedex-0yvyq2i0ac",
+     "name": "Voicedex",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "mcp-crowdwisdom-trading-1wp8tpf1vi",
+     "name": "CrowdWisdom Trading",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-ipvolt-proxy-toolkit-1a4zh6z0a1",
+     "name": "ipvolt Proxy Toolkit",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-kweather-1nzj8bi0pz",
+     "name": "KWeather",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-openshorts-1o668ty1o8",
+     "name": "OpenShorts",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-sapling-0fdkify0rt",
+     "name": "Sapling",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-scigantic-03stff80r0",
+     "name": "Scigantic",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-shortsync-0v1a9551te",
+     "name": "ShortSync",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-voltplan-1p1eyrq0li",
+     "name": "VoltPlan",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "api-daily-digest-1xefq8c1tm",
+     "name": "Daily Digest",
+     "category": "News"
+    },
+    {
+     "id": "api-monitor-the-situation-0vmmns407p",
+     "name": "Monitor the Situation",
+     "category": "News"
+    },
+    {
+     "id": "api-batchdata-00468ng14t",
+     "name": "BatchData",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-palimpsest-1a6clx70j1",
+     "name": "Palimpsest",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-ratedeed-city-home-facts-09ijvam0nq",
+     "name": "RateDeed City Home Facts",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-sagius-philosophy-quotes-0jpy5xu08t",
+     "name": "Sagius Philosophy Quotes",
+     "category": "Personality"
+    },
+    {
+     "id": "api-prefixkit-phone-lookup-1ms5sqt0ov",
+     "name": "prefixkit Phone Lookup",
+     "category": "Phone"
+    },
+    {
+     "id": "api-profile-photo-specs-1l2tla00wt",
+     "name": "Profile Photo Specs",
+     "category": "Photography"
+    },
+    {
+     "id": "api-remove-ac-1jxfz8b0g4",
+     "name": "remove.ac",
+     "category": "Photography"
+    },
+    {
+     "id": "api-upscale-media-0j7vyvr1yg",
+     "name": "Upscale Media",
+     "category": "Photography"
+    },
+    {
+     "id": "api-fencer-intel-15ih6jw0um",
+     "name": "Fencer Intel",
+     "category": "Security"
+    },
+    {
+     "id": "api-who-got-hacked-0vb4vjw1hy",
+     "name": "Who Got Hacked",
+     "category": "Security"
+    },
+    {
+     "id": "api-glowjakt-0c8q1pw079",
+     "name": "Glowjakt",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-shortsync-08ydubp1mh",
+     "name": "ShortSync",
+     "category": "Social"
+    },
+    {
+     "id": "api-asianscore-0xvpjt0065",
+     "name": "AsianScore",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-basketlog-1msk9cn1ho",
+     "name": "Basketlog",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-totality-exercise-013e76z039",
+     "name": "Totality Exercise",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-devseed-16bqjxm020",
+     "name": "DevSeed",
+     "category": "Test Data"
+    },
+    {
+     "id": "api-hello-world-045r8lp1tg",
+     "name": "Hello World",
+     "category": "Test Data"
+    },
+    {
+     "id": "api-narkis-avatars-0fwxxnw190",
+     "name": "Narkis Avatars",
+     "category": "Test Data"
+    },
+    {
+     "id": "api-sapling-0a35p4p1bt",
+     "name": "Sapling",
+     "category": "Text Analysis"
+    },
+    {
+     "id": "api-shipmenttracking-19mqf200bp",
+     "name": "ShipmentTracking",
+     "category": "Tracking"
+    },
+    {
+     "id": "api-sscc-pro-vision-0p6iiaa0hh",
+     "name": "SSCC Pro Vision",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-transportli-08us17119p",
+     "name": "Transportli",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-siz-la-1799e6f0vj",
+     "name": "siz.la",
+     "category": "URL Shorteners"
+    },
+    {
+     "id": "api-brazilian-license-plate-reader-0l7e2ok0g1",
+     "name": "Brazilian License Plate Reader",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-getfreecarcheck-19t0a491mn",
+     "name": "GetFreeCarCheck",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-revvedupcars-1qfej8g02l",
+     "name": "RevvedUpCars",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-vertov-077ysjz0o8",
+     "name": "Vertov",
+     "category": "Video"
+    },
+    {
+     "id": "api-kweather-13j48gx0jw",
+     "name": "KWeather",
+     "category": "Weather"
+    },
+    {
+     "id": "api-nimbo-weather-0d6fo7z0uz",
+     "name": "Nimbo Weather",
+     "category": "Weather"
+    }
+   ],
+   "removed": []
+  },
+  {
    "at": "2026-12-07T19:53:40.244Z",
    "commit": "6c553827338b609c462dc8142cd689631c66eb92",
    "added": [

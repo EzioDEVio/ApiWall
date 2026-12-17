@@ -27,11 +27,11 @@ auth, and open the docs in a click.
 
 <!-- Refreshed by the weekly catalog sync (npm run sync:report). Edit outside the markers. -->
 <!-- this-week:start -->
-**2,611 APIs** and **89 MCP servers** across **53 categories**.
+**2,697 APIs** and **97 MCP servers** across **53 categories**.
 
-**Latest catalog update (2026-12-07):** 66 new, 5 removed. [JamFrame](https://eziodevio.github.io/ApiWall/apis/jamframe/) · [FreeRPC](https://eziodevio.github.io/ApiWall/apis/freerpc/) · [Bible Verse](https://eziodevio.github.io/ApiWall/apis/bible-verse/) · [Deedz](https://eziodevio.github.io/ApiWall/apis/deedz/) · [EInvoice Engine](https://eziodevio.github.io/ApiWall/apis/einvoice-engine/) · [AmLichVietNam](https://eziodevio.github.io/ApiWall/apis/amlichvietnam/) · [Checkiday - National Holiday](https://eziodevio.github.io/ApiWall/apis/checkiday-national-holiday/) · [Coinbell](https://eziodevio.github.io/ApiWall/apis/coinbell/) and 58 more.
+**Latest catalog update (2026-12-17):** 94 new. [Dog Image](https://eziodevio.github.io/ApiWall/apis/dog-image/) · [AniBG](https://eziodevio.github.io/ApiWall/apis/anibg/) · [One Piece](https://eziodevio.github.io/ApiWall/apis/one-piece/) · [favicons](https://eziodevio.github.io/ApiWall/apis/favicons/) · [Al Montaka](https://eziodevio.github.io/ApiWall/apis/al-montaka/) · [Bayan Al-Islam](https://eziodevio.github.io/ApiWall/apis/bayan-al-islam/) · [IslamHouse](https://eziodevio.github.io/ApiWall/apis/islamhouse/) · [QuranEnc](https://eziodevio.github.io/ApiWall/apis/quranenc/) and 86 more.
 
-**Docs links:** 2,471 of 2,694 reachable (223 not reachable since 2026-12-07; 17 newly unreachable, 11 working again).
+**Docs links:** 2,548 of 2,788 reachable (240 not reachable since 2026-12-17; 31 newly unreachable, 14 working again).
 
 [What's new](https://eziodevio.github.io/ApiWall/changes/) · [Stats](https://eziodevio.github.io/ApiWall/stats/) · [Starter packs](https://eziodevio.github.io/ApiWall/packs/)
 <!-- this-week:end -->

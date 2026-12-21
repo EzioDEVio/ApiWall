@@ -27,11 +27,11 @@ auth, and open the docs in a click.
 
 <!-- Refreshed by the weekly catalog sync (npm run sync:report). Edit outside the markers. -->
 <!-- this-week:start -->
-**2,697 APIs** and **97 MCP servers** across **53 categories**.
+**2,784 APIs** and **104 MCP servers** across **53 categories**.
 
-**Latest catalog update (2026-12-17):** 94 new. [Dog Image](https://eziodevio.github.io/ApiWall/apis/dog-image/) · [AniBG](https://eziodevio.github.io/ApiWall/apis/anibg/) · [One Piece](https://eziodevio.github.io/ApiWall/apis/one-piece/) · [favicons](https://eziodevio.github.io/ApiWall/apis/favicons/) · [Al Montaka](https://eziodevio.github.io/ApiWall/apis/al-montaka/) · [Bayan Al-Islam](https://eziodevio.github.io/ApiWall/apis/bayan-al-islam/) · [IslamHouse](https://eziodevio.github.io/ApiWall/apis/islamhouse/) · [QuranEnc](https://eziodevio.github.io/ApiWall/apis/quranenc/) and 86 more.
+**Latest catalog update (2026-12-21):** 94 new. [Pet Import Guide](https://eziodevio.github.io/ApiWall/apis/pet-import-guide/) · [Internet Aesthetics](https://eziodevio.github.io/ApiWall/apis/internet-aesthetics/) · [ErgoScan](https://eziodevio.github.io/ApiWall/apis/ergoscan/) · [Atharvaveda](https://eziodevio.github.io/ApiWall/apis/atharvaveda/) · [Global Quran](https://eziodevio.github.io/ApiWall/apis/global-quran/) · [Ramayana](https://eziodevio.github.io/ApiWall/apis/ramayana/) · [Rigveda](https://eziodevio.github.io/ApiWall/apis/rigveda/) · [Samaveda](https://eziodevio.github.io/ApiWall/apis/samaveda/) and 86 more.
 
-**Docs links:** 2,548 of 2,788 reachable (240 not reachable since 2026-12-17; 31 newly unreachable, 14 working again).
+**Docs links:** 2,653 of 2,882 reachable (229 not reachable since 2026-12-21; 13 newly unreachable, 24 working again).
 
 [What's new](https://eziodevio.github.io/ApiWall/changes/) · [Stats](https://eziodevio.github.io/ApiWall/stats/) · [Starter packs](https://eziodevio.github.io/ApiWall/packs/)
 <!-- this-week:end -->

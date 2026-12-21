@@ -2,6 +2,483 @@
  "version": 1,
  "entries": [
   {
+   "at": "2026-12-21T15:45:22.763Z",
+   "commit": "7551f6995220a668f7720d8f128ccc698379fbde",
+   "added": [
+    {
+     "id": "api-pet-import-guide-1405b4h0jn",
+     "name": "Pet Import Guide",
+     "category": "Animals"
+    },
+    {
+     "id": "api-internet-aesthetics-0ctnrw71a8",
+     "name": "Internet Aesthetics",
+     "category": "Art & Design"
+    },
+    {
+     "id": "api-ergoscan-0q6bukj05d",
+     "name": "ErgoScan",
+     "category": "Blockchain"
+    },
+    {
+     "id": "api-atharvaveda-10ls7v20iu",
+     "name": "Atharvaveda",
+     "category": "Books"
+    },
+    {
+     "id": "api-global-quran-08muxp71ic",
+     "name": "Global Quran",
+     "category": "Books"
+    },
+    {
+     "id": "api-ramayana-0vz25uc1ld",
+     "name": "Ramayana",
+     "category": "Books"
+    },
+    {
+     "id": "api-rigveda-1stvj2i06s",
+     "name": "Rigveda",
+     "category": "Books"
+    },
+    {
+     "id": "api-samaveda-156ooj61u2",
+     "name": "Samaveda",
+     "category": "Books"
+    },
+    {
+     "id": "api-upanishads-1hk4t8a1r5",
+     "name": "Upanishads",
+     "category": "Books"
+    },
+    {
+     "id": "api-yajurveda-0qmkvou1rt",
+     "name": "Yajurveda",
+     "category": "Books"
+    },
+    {
+     "id": "api-acquy-annuaire-11tx7y21cl",
+     "name": "Acquy annuaire",
+     "category": "Business"
+    },
+    {
+     "id": "api-baltic-firms-0mb9vo51je",
+     "name": "Baltic Firms",
+     "category": "Business"
+    },
+    {
+     "id": "api-einvoicelint-1xwny151xe",
+     "name": "EInvoiceLint",
+     "category": "Business"
+    },
+    {
+     "id": "api-lansary-0j1l3tn1eh",
+     "name": "Lansary",
+     "category": "Business"
+    },
+    {
+     "id": "api-ukraine-builders-14g1q1o1wh",
+     "name": "Ukraine Builders",
+     "category": "Business"
+    },
+    {
+     "id": "api-dateclear-08vu5zv1x5",
+     "name": "DateClear",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-habil-0iec1pd1p9",
+     "name": "Hàbil",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-muslimsalat-0efotcr02s",
+     "name": "MuslimSalat",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-todaytally-1495m5x0l5",
+     "name": "TodayTally",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-imagg-cc-1s0sg3802i",
+     "name": "imagg.cc",
+     "category": "Cloud Storage & File Sharing"
+    },
+    {
+     "id": "api-curvecheck-167hzox1lz",
+     "name": "CurveCheck",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-ismarketup-climate-11521vb0en",
+     "name": "IsMarketUp Climate",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-mintme-1rsp5hg1iz",
+     "name": "MintMe",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-slay-money-0cu0tym19b",
+     "name": "Slay Money",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-strata-solana-token-safety-1qw4bmi106",
+     "name": "Strata Solana Token Safety",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-eu-b2b-compliance-1xkczxn03x",
+     "name": "EU B2B Compliance",
+     "category": "Data Validation"
+    },
+    {
+     "id": "api-agenfora-1n9tpmn1mq",
+     "name": "Agenfora",
+     "category": "Development"
+    },
+    {
+     "id": "api-cueston-1djk31v0bw",
+     "name": "Cueston",
+     "category": "Development"
+    },
+    {
+     "id": "api-quantumrand-0z9rx3b08z",
+     "name": "QuantumRand",
+     "category": "Development"
+    },
+    {
+     "id": "api-serpwiz-1x7xkcm1ds",
+     "name": "SerpWiz",
+     "category": "Development"
+    },
+    {
+     "id": "api-marathi-shabdakosh-0bec6zu16a",
+     "name": "Marathi Shabdakosh",
+     "category": "Dictionaries"
+    },
+    {
+     "id": "api-formatjet-12geaa205x",
+     "name": "FormatJet",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-lightningpdf-1jht8li0jz",
+     "name": "LightningPDF",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-revecto-1bqnkul1jg",
+     "name": "Revecto",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-samedaydesk-10ijni80iv",
+     "name": "SameDayDesk",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-slashforms-0euo0pz00p",
+     "name": "SlashForms",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-taskade-1foypex1ca",
+     "name": "Taskade",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-yople-1hp2y3w1cv",
+     "name": "Yople",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-awardclaw-0gl7i3317s",
+     "name": "AwardClaw",
+     "category": "Finance"
+    },
+    {
+     "id": "api-binapi24-0p350600bs",
+     "name": "BinAPI24",
+     "category": "Finance"
+    },
+    {
+     "id": "api-contas-da-lia-1teb30d14t",
+     "name": "Contas da Lia",
+     "category": "Finance"
+    },
+    {
+     "id": "api-fairbill-1dymsz500h",
+     "name": "FairBill",
+     "category": "Finance"
+    },
+    {
+     "id": "api-polycool-polymarket-157oq0z0wd",
+     "name": "Polycool Polymarket",
+     "category": "Finance"
+    },
+    {
+     "id": "api-tickstream-0vxgum91t4",
+     "name": "tickstream",
+     "category": "Finance"
+    },
+    {
+     "id": "api-espresso-map-1qlw5270mp",
+     "name": "Espresso Map",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-shelfdays-02beu7z0dj",
+     "name": "ShelfDays",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-api-skins-0y4vtrj0q4",
+     "name": "API Skins",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-cagepixel-1cytruz1c1",
+     "name": "CagePixel",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-palbreeder-1cc1wo71e7",
+     "name": "PalBreeder",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-mapmira-0jardeg19g",
+     "name": "Mapmira",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-mapricot-1kyfqno0am",
+     "name": "Mapricot",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-bidauthor-00xp7az1so",
+     "name": "BidAuthor",
+     "category": "Government"
+    },
+    {
+     "id": "api-hiring-cost-atlas-0ssboh114r",
+     "name": "Hiring Cost Atlas",
+     "category": "Government"
+    },
+    {
+     "id": "api-plainlimits-17qr89q0jq",
+     "name": "PlainLimits",
+     "category": "Government"
+    },
+    {
+     "id": "api-the-nursing-directory-18mcghj08i",
+     "name": "The Nursing Directory",
+     "category": "Health"
+    },
+    {
+     "id": "api-careerscape-0vvp7f01go",
+     "name": "Careerscape",
+     "category": "Jobs"
+    },
+    {
+     "id": "api-everynursejob-0ucjj1v1c1",
+     "name": "EveryNurseJob",
+     "category": "Jobs"
+    },
+    {
+     "id": "api-llm-latency-tracker-1dhgjlh1h3",
+     "name": "LLM Latency Tracker",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-wantprompt-0b30oo60qi",
+     "name": "WantPrompt",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "mcp-blia-10n0irc1rp",
+     "name": "BLIA",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-btb-finance-0z9ibw716s",
+     "name": "BTB Finance",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-changedon-04sq06s0tu",
+     "name": "ChangedOn",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-lead-scorer-0kumvic1bu",
+     "name": "Lead Scorer",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-mdr-ledger-0aplpy107s",
+     "name": "MDR Ledger",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-shop-nobi-084rkfd0h6",
+     "name": "Shop Nobi",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-thewavly-0o6wld90qt",
+     "name": "TheWavly",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "api-bmiapi-0lu25w0180",
+     "name": "bmiapi",
+     "category": "Music"
+    },
+    {
+     "id": "api-ai-token-price-0bvzm4n0rt",
+     "name": "AI Token Price",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-askdatacenter-0x2dun507j",
+     "name": "askdatacenter",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-austinsdomain-1qo4frz16p",
+     "name": "AustinsDomain",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-meridian-by-mountain-wave-1f6ikr01oq",
+     "name": "Meridian by Mountain Wave",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-nomadswipe-city-places-1my72i40r1",
+     "name": "NomadSwipe City Places",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-prosto-tools-1guhkpm1tg",
+     "name": "Prosto Tools",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-repairinfo-0pqu5r41nf",
+     "name": "repairinfo",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-technize-0l9brko0kr",
+     "name": "Technize",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-truvace-1r9xl3x1uz",
+     "name": "Truvace",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-vpsgrade-0zwz3m50lc",
+     "name": "VPSGrade",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-removezero-0nmgbu913s",
+     "name": "RemoveZero",
+     "category": "Photography"
+    },
+    {
+     "id": "api-cosmodex-1c9p517111",
+     "name": "CosmoDex",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-certifieddata-1mon3xc1dr",
+     "name": "CertifiedData",
+     "category": "Security"
+    },
+    {
+     "id": "api-securexcel-07gm0fd0nk",
+     "name": "SecureXcel",
+     "category": "Security"
+    },
+    {
+     "id": "api-checkedpromo-0yoy1l90hh",
+     "name": "CheckedPromo",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-pricebell-017x86c0hd",
+     "name": "PriceBell",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-si5-global-0cmr3f40y9",
+     "name": "SI5 Global",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-unitprice-00jtoxf1rx",
+     "name": "UnitPrice",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-usenadia-0kh86h60qh",
+     "name": "UseNadia",
+     "category": "Social"
+    },
+    {
+     "id": "api-zernio-1092d3717l",
+     "name": "Zernio",
+     "category": "Social"
+    },
+    {
+     "id": "api-crossfitos-exercises-0kj2jqf1op",
+     "name": "CrossFitOS Exercises",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-football-odds-0j0p5r81k7",
+     "name": "Football Odds",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-routeanyday-0f4414d178",
+     "name": "RouteAnyDay",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-the-dwell-07bhw5u1ut",
+     "name": "The Dwell",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-waymatrix-1ofde99002",
+     "name": "WayMatrix",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-motor-yearbook-0hacwlg0a2",
+     "name": "Motor Yearbook",
+     "category": "Vehicle"
+    },
+    {
+     "id": "api-transcriptmagic-1ei2bgr1yy",
+     "name": "TranscriptMagic",
+     "category": "Video"
+    }
+   ],
+   "removed": []
+  },
+  {
    "at": "2026-12-17T15:35:12.957Z",
    "commit": "b1ac4b9bf2c238d90c75fd59a1967a019d92ea65",
    "added": [

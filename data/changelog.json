@@ -2,6 +2,478 @@
  "version": 1,
  "entries": [
   {
+   "at": "2026-12-28T16:56:33.466Z",
+   "commit": "549fabe7ae8938968e2fe3786e621fd1a1ce77ff",
+   "added": [
+    {
+     "id": "api-iiinu-dog-breeds-1ppsp0s0mo",
+     "name": "Iiinu Dog Breeds",
+     "category": "Animals"
+    },
+    {
+     "id": "api-petlium-14yruub16m",
+     "name": "Petlium",
+     "category": "Animals"
+    },
+    {
+     "id": "api-scanify-1a5wn1s0iy",
+     "name": "Scanify",
+     "category": "Anti-Malware"
+    },
+    {
+     "id": "api-studid-157ac650dl",
+     "name": "Studid",
+     "category": "Authentication & Authorization"
+    },
+    {
+     "id": "api-bitview-1shw7fs07h",
+     "name": "Bitview",
+     "category": "Blockchain"
+    },
+    {
+     "id": "api-zecblock-1cg2gqg02i",
+     "name": "ZecBlock",
+     "category": "Blockchain"
+    },
+    {
+     "id": "api-gurbani-soul-hukamnama-18hy33f17n",
+     "name": "Gurbani Soul Hukamnama",
+     "category": "Books"
+    },
+    {
+     "id": "api-gainflow-13vpcsj1hj",
+     "name": "Gainflow",
+     "category": "Business"
+    },
+    {
+     "id": "api-chronary-1uku96w18s",
+     "name": "Chronary",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-k7labs-date-maths-0xgsn310i1",
+     "name": "k7labs Date Maths",
+     "category": "Calendar"
+    },
+    {
+     "id": "api-bitcoin-holding-difficulty-1nlcnln1ly",
+     "name": "Bitcoin Holding Difficulty",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-bitpont-public-market-data-0pehx6z01x",
+     "name": "Bitpont Public Market Data",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-btcmox-0m9t9h91rv",
+     "name": "BTCMox",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-capticker-0s7vhxi0rv",
+     "name": "CapTicker",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-crypto-papi-0l4bf9y1mm",
+     "name": "Crypto Papi",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-sleuthxbt-1t25dlo17v",
+     "name": "SleuthXBT",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-somenano-120sxmy0s4",
+     "name": "SomeNano",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-tradermarketcap-0500anv131",
+     "name": "TraderMarketCap",
+     "category": "Cryptocurrency"
+    },
+    {
+     "id": "api-chartsly-192qne81fd",
+     "name": "Chartsly",
+     "category": "Development"
+    },
+    {
+     "id": "api-fileion-0qbxgdo18s",
+     "name": "Fileion",
+     "category": "Development"
+    },
+    {
+     "id": "api-gp-digital-web-data-1gu3trk0od",
+     "name": "GP Digital Web Data",
+     "category": "Development"
+    },
+    {
+     "id": "api-linkbunny-placement-checker-1stbehd0w9",
+     "name": "LinkBunny Placement Checker",
+     "category": "Development"
+    },
+    {
+     "id": "api-shotfly-0qmpja20hl",
+     "name": "Shotfly",
+     "category": "Development"
+    },
+    {
+     "id": "api-uaid-12tgruj0jm",
+     "name": "uaid",
+     "category": "Development"
+    },
+    {
+     "id": "api-web-checks-1mdhezp1pz",
+     "name": "Web checks",
+     "category": "Development"
+    },
+    {
+     "id": "api-wuqiongzhiwai-llms-txt-validator-1q7oiaz0rw",
+     "name": "Wuqiongzhiwai llms.txt Validator",
+     "category": "Development"
+    },
+    {
+     "id": "api-rentley-pdf-0vil8z71az",
+     "name": "Rentley PDF",
+     "category": "Documents & Productivity"
+    },
+    {
+     "id": "api-emaildomaincheck-1p73g4w0a1",
+     "name": "EmailDomainCheck",
+     "category": "Email"
+    },
+    {
+     "id": "api-emailit-0juvjc31yj",
+     "name": "Emailit",
+     "category": "Email"
+    },
+    {
+     "id": "api-agents-unite-0e7i4m71r8",
+     "name": "Agents Unite",
+     "category": "Finance"
+    },
+    {
+     "id": "api-divr-1d4t31v0kg",
+     "name": "Divr",
+     "category": "Finance"
+    },
+    {
+     "id": "api-goldprice-earth-0jxafae01o",
+     "name": "GoldPrice Earth",
+     "category": "Finance"
+    },
+    {
+     "id": "api-psx-lens-1tkd9zy1bi",
+     "name": "PSX Lens",
+     "category": "Finance"
+    },
+    {
+     "id": "api-sheru-wealth-08nj8mh0jm",
+     "name": "Sheru Wealth",
+     "category": "Finance"
+    },
+    {
+     "id": "api-cannonball-01aziys1c4",
+     "name": "Cannonball",
+     "category": "Food & Drink"
+    },
+    {
+     "id": "api-slotaudit-0yxybbj1e3",
+     "name": "SlotAudit",
+     "category": "Games & Comics"
+    },
+    {
+     "id": "api-iplore-1rz3km81p2",
+     "name": "iplore",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-opentopography-catalog-1qploq40l3",
+     "name": "OpenTopography Catalog",
+     "category": "Geocoding"
+    },
+    {
+     "id": "api-koubo-radar-064ame516v",
+     "name": "Koubo Radar",
+     "category": "Government"
+    },
+    {
+     "id": "api-label-clerk-11af7am032",
+     "name": "Label Clerk",
+     "category": "Government"
+    },
+    {
+     "id": "api-edmedprices-1khc7vy0dl",
+     "name": "EDmedPrices",
+     "category": "Health"
+    },
+    {
+     "id": "api-oushodh-1bz1owg1ww",
+     "name": "Oushodh",
+     "category": "Health"
+    },
+    {
+     "id": "api-verifieddose-1548yfh1ok",
+     "name": "VerifiedDose",
+     "category": "Health"
+    },
+    {
+     "id": "api-dealmahal-1ugh44n1sn",
+     "name": "DealMahal",
+     "category": "Jobs"
+    },
+    {
+     "id": "api-agnost-ai-0w831pz18r",
+     "name": "Agnost AI",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-ai-model-retirement-registry-0hsyx3q1s6",
+     "name": "AI Model Retirement Registry",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "api-moderator-labs-0vzkd9k0ba",
+     "name": "Moderator Labs",
+     "category": "Machine Learning"
+    },
+    {
+     "id": "mcp-1club-14xsmo00yi",
+     "name": "1club",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-ai-trainers-jobs-06sswd30q9",
+     "name": "AI Trainers Jobs",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-bitpont-0qj3w470ly",
+     "name": "Bitpont",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-cannonball-0lo47791eh",
+     "name": "Cannonball",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-datatoll-18gyzvu1us",
+     "name": "DataToll",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-ebbr-0vgmdqf0es",
+     "name": "ebbr",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-etfiq-1258wq71f1",
+     "name": "ETFIQ",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-farout-1cndzmg0yj",
+     "name": "FarOut",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-filmeeai-0tn896g05y",
+     "name": "FilmeeAi",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-filmstills-08xowo2173",
+     "name": "filmstills",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-givagent-01fdcd913g",
+     "name": "GivAgent",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-jobicy-0h7job51ta",
+     "name": "Jobicy",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-layercity-128ke0q175",
+     "name": "Layercity",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-maestro-ad-library-06yj2oc0am",
+     "name": "Maestro Ad Library",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-micro-api-lab-ai-document-tools-1yqdvid1mp",
+     "name": "Micro-API Lab AI Document Tools",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-project-consulting-index-0q2ujjc14c",
+     "name": "Project Consulting Index",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-receiptedit-0ny936x14d",
+     "name": "ReceiptEdit",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-sealqr-00uvnp21hs",
+     "name": "SealQR",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-simowl-1qyvn4p0w8",
+     "name": "SimOwl",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-suzhe-ai-pricing-10ykl6w1wu",
+     "name": "SuZhe AI Pricing",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-web-checks-1gq47k515s",
+     "name": "Web checks",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "mcp-zecblock-0vj20v51hu",
+     "name": "ZecBlock",
+     "category": "MCP Servers"
+    },
+    {
+     "id": "api-cellect-data-0qtuilb14a",
+     "name": "Cellect Data",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-la-grande-carte-0jzjyhz0it",
+     "name": "La Grande Carte",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-north-korea-hub-0db34ly0bw",
+     "name": "North Korea Hub",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-parcelpermit-0w1sbx00ts",
+     "name": "ParcelPermit",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-reference-source-02fmi3a0ei",
+     "name": "Reference Source",
+     "category": "Open Data"
+    },
+    {
+     "id": "api-deeper-questions-1wh3xwr0mi",
+     "name": "DEEPER Questions",
+     "category": "Personality"
+    },
+    {
+     "id": "api-presagiora-0lgjxr81aw",
+     "name": "Presagiora",
+     "category": "Personality"
+    },
+    {
+     "id": "api-auroraoval-1utwa8002l",
+     "name": "AuroraOval",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-feutex-0uiodnd08h",
+     "name": "FeuTex",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-harvard-dataverse-1hb6vcl0ol",
+     "name": "Harvard Dataverse",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-paleobiology-database-0dycfn71x8",
+     "name": "Paleobiology Database",
+     "category": "Science & Math"
+    },
+    {
+     "id": "api-arkhas-feen-0p3jyuw0bm",
+     "name": "Arkhas Feen",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-commercelogica-0syk8nv1vq",
+     "name": "Commercelogica",
+     "category": "Shopping"
+    },
+    {
+     "id": "api-euler-stream-1ox1e4g1rb",
+     "name": "Euler Stream",
+     "category": "Social"
+    },
+    {
+     "id": "api-1club-1rm2bhw094",
+     "name": "1club",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-crossfit-results-1a1vjve0rz",
+     "name": "CrossFit Results",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-fine-print-nba-063y9vc1nf",
+     "name": "Fine Print NBA",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-oddsgrid-0c6jq021m2",
+     "name": "OddsGrid",
+     "category": "Sports & Fitness"
+    },
+    {
+     "id": "api-fakexlab-1g83oy00dt",
+     "name": "FakeXLab",
+     "category": "Test Data"
+    },
+    {
+     "id": "api-locrank-0dh85df1xg",
+     "name": "LocRank",
+     "category": "Text Analysis"
+    },
+    {
+     "id": "api-ktemia-0u4zpf9020",
+     "name": "Ktemia",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-planetrack-0883cia0b6",
+     "name": "PlaneTrack",
+     "category": "Transportation"
+    },
+    {
+     "id": "api-filmstills-17foz8c1hw",
+     "name": "filmstills",
+     "category": "Video"
+    },
+    {
+     "id": "api-barowatch-1ws50001rd",
+     "name": "BaroWatch",
+     "category": "Weather"
+    }
+   ],
+   "removed": []
+  },
+  {
    "at": "2026-12-21T15:45:22.763Z",
    "commit": "7551f6995220a668f7720d8f128ccc698379fbde",
    "added": [

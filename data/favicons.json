@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T15:45:29.448Z",
+ "updatedAt": "2026-12-28T16:56:39.896Z",
  "entries": {
   "api-openai-api-1rmb4o81bp": {
    "file": "api-openai-api-1rmb4o81bp.png",
@@ -20701,6 +20701,736 @@
    "pageUrl": "https://www.pricebell.dev/",
    "method": "declared",
    "fetchedAt": "2026-12-21T15:45:29.272Z"
+  },
+  "api-bitview-1shw7fs07h": {
+   "file": "api-bitview-1shw7fs07h.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "edce4f1400b53ddb7ff0ae6823f9f8663c9ab6b2a959e440103aee9650729f7e",
+   "iconUrl": "https://bitview.space/favicon.ico",
+   "pageUrl": "https://bitview.space/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:34.466Z"
+  },
+  "api-scanify-1a5wn1s0iy": {
+   "file": "api-scanify-1a5wn1s0iy.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "3225438461fa150a8089a0e5694cdc17bcebe50c4f3befa7ecdfb54b020dff2b",
+   "iconUrl": "https://scanify.to/apple-touch-icon.png",
+   "pageUrl": "https://scanify.to/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.653Z"
+  },
+  "api-zecblock-1cg2gqg02i": {
+   "file": "api-zecblock-1cg2gqg02i.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "009e4460b9ab67d853c846d52e9da51a07a8f2d4191739c5e7ede55655de7167",
+   "iconUrl": "https://zecblock.com/icon-192.png",
+   "pageUrl": "https://zecblock.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.714Z"
+  },
+  "api-iiinu-dog-breeds-1ppsp0s0mo": {
+   "file": "api-iiinu-dog-breeds-1ppsp0s0mo.png",
+   "width": 128,
+   "height": 128,
+   "sha256": "badc8dbef3f737795204b735327af81fcf2ab0f74464f966e2c07d0b99cfcb64",
+   "iconUrl": "https://github.com/doocts.png?size=128",
+   "pageUrl": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md",
+   "method": "github-owner",
+   "fetchedAt": "2026-12-28T16:56:34.719Z"
+  },
+  "api-bitcoin-holding-difficulty-1nlcnln1ly": {
+   "file": "api-bitcoin-holding-difficulty-1nlcnln1ly.ico",
+   "width": 256,
+   "height": 256,
+   "sha256": "019be9dbdaa4fa4a288df93363a7b494e0711904bc2a3635c884ef7137447719",
+   "iconUrl": "https://hollandparkcap.com/favicon.ico",
+   "pageUrl": "https://hollandparkcap.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.770Z"
+  },
+  "api-gurbani-soul-hukamnama-18hy33f17n": {
+   "file": "api-gurbani-soul-hukamnama-18hy33f17n.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "d45b21b0e762770bbf733d4e11f0cfefa6ce1230e6a8762aef42aa7a1191983a",
+   "iconUrl": "https://gurbanisoul.com/icons/apple-touch-icon.png",
+   "pageUrl": "https://gurbanisoul.com/en",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.790Z"
+  },
+  "api-bitpont-public-market-data-0pehx6z01x": {
+   "file": "api-bitpont-public-market-data-0pehx6z01x.png",
+   "width": 265,
+   "height": 265,
+   "sha256": "5b79de355af297904c23f51174222803b1aac6da842e64f98393fdce55f32494",
+   "iconUrl": "https://www.bitpont.com/favicon.ico",
+   "pageUrl": "https://www.bitpont.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:34.874Z"
+  },
+  "api-petlium-14yruub16m": {
+   "file": "api-petlium-14yruub16m.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+   "iconUrl": "https://petlium.dev/favicon.ico?favicon.117ezoe8m31dk.ico?dpl=3c87701dfbaa203df80ef8ec27a86dc7d1b7496f",
+   "pageUrl": "https://petlium.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.911Z"
+  },
+  "api-sleuthxbt-1t25dlo17v": {
+   "file": "api-sleuthxbt-1t25dlo17v.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "80d992534387e4bd1c80b2ed716fc4e40880e196da876d4440655227f8e7319f",
+   "iconUrl": "https://sleuthxbt.com/apple-icon.png?apple-icon.30mo48vs_i8k8.png",
+   "pageUrl": "https://sleuthxbt.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.945Z"
+  },
+  "api-studid-157ac650dl": {
+   "file": "api-studid-157ac650dl.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "43ef5f64dcbb85aed2bc4080b37d9f3e3180f852f9fe073618d4b5638afefb63",
+   "iconUrl": "https://studid.io/apple-touch-icon.png",
+   "pageUrl": "https://studid.io/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:34.956Z"
+  },
+  "api-linkbunny-placement-checker-1stbehd0w9": {
+   "file": "api-linkbunny-placement-checker-1stbehd0w9.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "0cb25f3dd7dcc4fa328fe33c0dfac33422cfe049376350702269bf31fa80c9f0",
+   "iconUrl": "https://getlinkbunny.com/apple-touch-icon.png",
+   "pageUrl": "https://getlinkbunny.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.040Z"
+  },
+  "api-gainflow-13vpcsj1hj": {
+   "file": "api-gainflow-13vpcsj1hj.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "1795a9152d08e7ba0fca0f55d58c97a469312a2253c6125d82c23515bc5abcf8",
+   "iconUrl": "https://docs.gainflow.ai/mintlify-assets/_mintlify/favicons/gainflow-ai/6a_BbzHFyemdl-17/_generated/favicon/android-chrome-192x192.png",
+   "pageUrl": "https://docs.gainflow.ai/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.052Z"
+  },
+  "api-fileion-0qbxgdo18s": {
+   "file": "api-fileion-0qbxgdo18s.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "7e6ddeb9aa665573d62ef5e25f6c84c6ea0c05527d4027d53d46c5ff2586542b",
+   "iconUrl": "https://developers.fileion.com/images/developers/apple-touch-icon-180.png",
+   "pageUrl": "https://developers.fileion.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.383Z"
+  },
+  "api-uaid-12tgruj0jm": {
+   "file": "api-uaid-12tgruj0jm.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "db8909d36b3837187e3e7e6a6c2e599a2cfe4766aff2dc1694694bb347b63b7b",
+   "iconUrl": "https://ua.tn3w.dev/apple-touch-icon.png",
+   "pageUrl": "https://ua.tn3w.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.391Z"
+  },
+  "api-emaildomaincheck-1p73g4w0a1": {
+   "file": "api-emaildomaincheck-1p73g4w0a1.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "56be62998e768a66bdd5886c30a874e4f05ee89e908b5513d439cb39004f98a1",
+   "iconUrl": "https://emaildomaincheck.com/icon-192.png",
+   "pageUrl": "https://emaildomaincheck.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.450Z"
+  },
+  "api-emailit-0juvjc31yj": {
+   "file": "api-emailit-0juvjc31yj.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "0ec46bd0fa83bda9669f64e910368578853743c767a6cdc8bcad26e225bfdf64",
+   "iconUrl": "https://emailit.com/apple-touch-icon.png",
+   "pageUrl": "https://emailit.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.505Z"
+  },
+  "api-web-checks-1mdhezp1pz": {
+   "file": "api-web-checks-1mdhezp1pz.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "f0958bed122e30d13a3e535a5a33c37f01d38306db14c8b8024c56fd7f8c9aee",
+   "iconUrl": "https://webchecks.app/apple-touch-icon.png",
+   "pageUrl": "https://webchecks.app/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.595Z"
+  },
+  "api-somenano-120sxmy0s4": {
+   "file": "api-somenano-120sxmy0s4.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "77a2681667c5fdf34cedb18a9eb900a01fc0b3964489b48535a07035bae37919",
+   "iconUrl": "https://node.somenano.com/apple-touch-icon.png",
+   "pageUrl": "https://node.somenano.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.605Z"
+  },
+  "api-psx-lens-1tkd9zy1bi": {
+   "file": "api-psx-lens-1tkd9zy1bi.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "2d1bec80b14448af296cecd7ad972eeb536fbeaff9861759f45e6bf01eef9694",
+   "iconUrl": "https://api.psxlens.com/favicon.ico",
+   "pageUrl": "https://api.psxlens.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:35.723Z"
+  },
+  "api-crypto-papi-0l4bf9y1mm": {
+   "file": "api-crypto-papi-0l4bf9y1mm.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "07b26c87d52ad2c67924b78c778a4aa3ed28f4101a35bf8117ae84297b9e4e04",
+   "iconUrl": "https://cryptopapi.dev/img/crypto-papi-install-192.png",
+   "pageUrl": "https://cryptopapi.dev/en/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.796Z"
+  },
+  "api-sheru-wealth-08nj8mh0jm": {
+   "file": "api-sheru-wealth-08nj8mh0jm.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "865fc0a464bed4e82e9e07ad61aa69405dd57ade4512fb6ab7aea940e4c959a3",
+   "iconUrl": "https://www.sheruwealth.com/apple-touch-icon.png?v=2",
+   "pageUrl": "https://www.sheruwealth.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.856Z"
+  },
+  "api-agents-unite-0e7i4m71r8": {
+   "file": "api-agents-unite-0e7i4m71r8.png",
+   "width": 128,
+   "height": 128,
+   "sha256": "97dd1e56382d49657190f8601b11ca159a11d80ae69ba3d90df11c2790503902",
+   "iconUrl": "https://github.com/rahiakil.png?size=128",
+   "pageUrl": "https://github.com/rahiakil/agents-unite",
+   "method": "github-owner",
+   "fetchedAt": "2026-12-28T16:56:35.859Z"
+  },
+  "api-goldprice-earth-0jxafae01o": {
+   "file": "api-goldprice-earth-0jxafae01o.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "9bba555218756fe2a14131cfbc421520046d5524df36d0094583f9835a486112",
+   "iconUrl": "https://goldprice.earth/apple-touch-icon.png",
+   "pageUrl": "https://goldprice.earth/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:35.936Z"
+  },
+  "api-capticker-0s7vhxi0rv": {
+   "file": "api-capticker-0s7vhxi0rv.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "5105c382faa2104e497a684215d02172cfce4528f4255903387ef3770160cd92",
+   "iconUrl": "https://capticker.com/favicon.ico",
+   "pageUrl": "https://capticker.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:35.951Z"
+  },
+  "api-iplore-1rz3km81p2": {
+   "file": "api-iplore-1rz3km81p2.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "139e508220e67fdc21ab27032510c9f1d0c22a84597b3f244bdf1c8380bad2cf",
+   "iconUrl": "https://ip.tn3w.dev/apple-touch-icon.png",
+   "pageUrl": "https://ip.tn3w.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.045Z"
+  },
+  "api-dealmahal-1ugh44n1sn": {
+   "file": "api-dealmahal-1ugh44n1sn.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "a2b964ce863c12b22916e9699a71bd0c23e7e364c6c136ffef9b48ab98d4c824",
+   "iconUrl": "https://dealmahal.com/apple-touch-icon.png",
+   "pageUrl": "https://dealmahal.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.317Z"
+  },
+  "api-slotaudit-0yxybbj1e3": {
+   "file": "api-slotaudit-0yxybbj1e3.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "4a2c65e7869abdf03a8450670fb33ee2402efb4a758ae8f3e1840805f61260a8",
+   "iconUrl": "https://slotaudit.com/apple-touch-icon.png",
+   "pageUrl": "https://slotaudit.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.344Z"
+  },
+  "api-shotfly-0qmpja20hl": {
+   "file": "api-shotfly-0qmpja20hl.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "e571161bc3c9efeef69896506ce90e0c227b52d8cbbaed7f06bd6d42fb402d32",
+   "iconUrl": "https://shotfly.dev/apple-icon?3b2d62dc10ea99b4",
+   "pageUrl": "https://shotfly.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.439Z"
+  },
+  "api-moderator-labs-0vzkd9k0ba": {
+   "file": "api-moderator-labs-0vzkd9k0ba.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "658644417a5367a80062443911237714f175b021bcdd1b7cd122be91cd741746",
+   "iconUrl": "https://moderatorlabs.com/apple-touch-icon.png",
+   "pageUrl": "https://moderatorlabs.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.452Z"
+  },
+  "api-divr-1d4t31v0kg": {
+   "file": "api-divr-1d4t31v0kg.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "46fda74ffcadb09bf9695c75245e06038563aa47b58e99cd83174d1a388727fe",
+   "iconUrl": "https://api.divr.es/apple-touch-icon.png",
+   "pageUrl": "https://api.divr.es/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.514Z"
+  },
+  "mcp-bitpont-0qj3w470ly": {
+   "file": "mcp-bitpont-0qj3w470ly.png",
+   "width": 265,
+   "height": 265,
+   "sha256": "5b79de355af297904c23f51174222803b1aac6da842e64f98393fdce55f32494",
+   "iconUrl": "https://www.bitpont.com/favicon.ico",
+   "pageUrl": "https://www.bitpont.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:36.528Z"
+  },
+  "api-cannonball-01aziys1c4": {
+   "file": "api-cannonball-01aziys1c4.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "ab4c55f3a70ca29de24b7e78d04a03054bf10a7b80f454c0bca32d0b1164cdc3",
+   "iconUrl": "https://cannonballdata.com/brand/apple-touch-icon.png",
+   "pageUrl": "https://cannonballdata.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.618Z"
+  },
+  "api-ai-model-retirement-registry-0hsyx3q1s6": {
+   "file": "api-ai-model-retirement-registry-0hsyx3q1s6.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "5229a02bc62577e670ac9e0c5b761617ad32f9e0211bcc44bf9d875d44842291",
+   "iconUrl": "https://deadlinefix.com/favicon-192.png",
+   "pageUrl": "https://deadlinefix.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.631Z"
+  },
+  "api-agnost-ai-0w831pz18r": {
+   "file": "api-agnost-ai-0w831pz18r.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "5396d69c5bc7776d3174767a2ecb23d6238fdba22bf755c5b68970af47bb6713",
+   "iconUrl": "https://docs.agnost.ai/mintlify-assets/_mintlify/favicons/agnostai/4so8rGq1kC3SW78P/_generated/favicon/android-chrome-192x192.png",
+   "pageUrl": "https://docs.agnost.ai/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.637Z"
+  },
+  "api-edmedprices-1khc7vy0dl": {
+   "file": "api-edmedprices-1khc7vy0dl.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "02d10a10f05a1cf990e96bf8539431c45e1980e9e4fed3b056839cbf91883a91",
+   "iconUrl": "https://edmedprices.com/apple-icon",
+   "pageUrl": "https://edmedprices.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.641Z"
+  },
+  "mcp-ai-trainers-jobs-06sswd30q9": {
+   "file": "mcp-ai-trainers-jobs-06sswd30q9.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "a92fd091050c43a3e210c90cab15e1cd06a6c8a9f3d292e1b67ff0284c61f050",
+   "iconUrl": "https://aitrainers.jobs/icons/apple-touch-icon.png",
+   "pageUrl": "https://aitrainers.jobs/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.647Z"
+  },
+  "api-opentopography-catalog-1qploq40l3": {
+   "file": "api-opentopography-catalog-1qploq40l3.ico",
+   "width": 16,
+   "height": 16,
+   "sha256": "f13ce527ee24fca031c3116a5aea24d94f698ded35a311ceb9c66afb7b9338ac",
+   "iconUrl": "https://portal.opentopography.org/images/favicon.ico",
+   "pageUrl": "https://portal.opentopography.org/login",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.833Z"
+  },
+  "mcp-jobicy-0h7job51ta": {
+   "file": "mcp-jobicy-0h7job51ta.png",
+   "width": 128,
+   "height": 128,
+   "sha256": "79b5f6ed0dafbfeb880d008495c840eba3362ae4b3a5387da340574aa63325c5",
+   "iconUrl": "https://github.com/jobicy.png?size=128",
+   "pageUrl": "https://github.com/Jobicy/remote-jobs-mcp-server",
+   "method": "github-owner",
+   "fetchedAt": "2026-12-28T16:56:36.875Z"
+  },
+  "mcp-etfiq-1258wq71f1": {
+   "file": "mcp-etfiq-1258wq71f1.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "030c0dcff195453552eb881448c8b2fe8ad90d84c0fefac360bcd1b27e42fc57",
+   "iconUrl": "https://etfiq.com/apple-touch-icon.png",
+   "pageUrl": "https://etfiq.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:36.953Z"
+  },
+  "mcp-filmeeai-0tn896g05y": {
+   "file": "mcp-filmeeai-0tn896g05y.ico",
+   "width": 256,
+   "height": 256,
+   "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+   "iconUrl": "https://filmee.app/favicon.ico?favicon.2vob68tjqpejf.ico",
+   "pageUrl": "https://filmee.app/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.011Z"
+  },
+  "mcp-filmstills-08xowo2173": {
+   "file": "mcp-filmstills-08xowo2173.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "810a1dc8b35ec6811238daffb7300dd8446a63a0673d1ca97c0e50c7f94af3ff",
+   "iconUrl": "https://filmstills.io/favicon.ico",
+   "pageUrl": "https://filmstills.io/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:37.022Z"
+  },
+  "mcp-1club-14xsmo00yi": {
+   "file": "mcp-1club-14xsmo00yi.png",
+   "width": 128,
+   "height": 128,
+   "sha256": "55b41f810c484ba107b3af53fa7af9f42b6244a0df2fe13d4f11be1968c2544f",
+   "iconUrl": "https://1club.me/icon.png",
+   "pageUrl": "https://1club.me/us",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.058Z"
+  },
+  "mcp-micro-api-lab-ai-document-tools-1yqdvid1mp": {
+   "file": "mcp-micro-api-lab-ai-document-tools-1yqdvid1mp.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "ad16ecfe5d555cdac4da35b9c85dfff0756c4acc5a3c7bc78f4405bf5d996d0e",
+   "iconUrl": "https://mcpize.com/favicon-192x192.png",
+   "pageUrl": "https://mcpize.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.085Z"
+  },
+  "api-oushodh-1bz1owg1ww": {
+   "file": "api-oushodh-1bz1owg1ww.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "95301790e726898315b24bda3f47deb33bf32547885d69796e3be49510ce0999",
+   "iconUrl": "https://oushodh.dev/apple-touch-icon.png",
+   "pageUrl": "https://oushodh.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.179Z"
+  },
+  "mcp-layercity-128ke0q175": {
+   "file": "mcp-layercity-128ke0q175.png",
+   "width": 500,
+   "height": 500,
+   "sha256": "7cd786392bdb26320c3323714329c6b5108a0337d432a244f9162d84dca0c347",
+   "iconUrl": "https://layercity.com/icon.png?icon.bbe57d94.png",
+   "pageUrl": "https://layercity.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.191Z"
+  },
+  "mcp-project-consulting-index-0q2ujjc14c": {
+   "file": "mcp-project-consulting-index-0q2ujjc14c.jpg",
+   "width": 128,
+   "height": 128,
+   "sha256": "6c5670e9a14fb6242dbafafa7719ee859c9f26ef37acd45e02b4dc328cd35c3c",
+   "iconUrl": "https://github.com/ramirkoz.png?size=128",
+   "pageUrl": "https://github.com/ramirkoz/project-consulting-mcp",
+   "method": "github-owner",
+   "fetchedAt": "2026-12-28T16:56:37.210Z"
+  },
+  "mcp-maestro-ad-library-06yj2oc0am": {
+   "file": "mcp-maestro-ad-library-06yj2oc0am.png",
+   "width": 876,
+   "height": 332,
+   "sha256": "603103fa66eeb95af587d29ed29e0352ff135bb3428dc0fcd40177eec02f24d0",
+   "iconUrl": "https://maestrogtm.com/favicon.ico",
+   "pageUrl": "https://maestrogtm.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:37.243Z"
+  },
+  "mcp-receiptedit-0ny936x14d": {
+   "file": "mcp-receiptedit-0ny936x14d.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "02e7742dbbc5df627d3afee64126b9f4f98d52ef090120dd215b614f9ebbb4ab",
+   "iconUrl": "https://receiptedit.com/favicon.ico",
+   "pageUrl": "https://receiptedit.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:37.270Z"
+  },
+  "mcp-suzhe-ai-pricing-10ykl6w1wu": {
+   "file": "mcp-suzhe-ai-pricing-10ykl6w1wu.png",
+   "width": 128,
+   "height": 128,
+   "sha256": "1b2604e137329be1fe31eee8dd42dee457118ff8486563a67bfa4447f5113876",
+   "iconUrl": "https://github.com/suzhe-ai.png?size=128",
+   "pageUrl": "https://github.com/suzhe-ai/ai-pricing-mcp",
+   "method": "github-owner",
+   "fetchedAt": "2026-12-28T16:56:37.454Z"
+  },
+  "mcp-farout-1cndzmg0yj": {
+   "file": "mcp-farout-1cndzmg0yj.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "a8b4b4022e53f00d5b8ecd86ea00b5e3a1892364e869ca4291011f7ef14cb532",
+   "iconUrl": "https://farout.now/apple-icon",
+   "pageUrl": "https://farout.now/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.472Z"
+  },
+  "mcp-zecblock-0vj20v51hu": {
+   "file": "mcp-zecblock-0vj20v51hu.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "009e4460b9ab67d853c846d52e9da51a07a8f2d4191739c5e7ede55655de7167",
+   "iconUrl": "https://zecblock.com/icon-192.png",
+   "pageUrl": "https://zecblock.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.475Z"
+  },
+  "mcp-web-checks-1gq47k515s": {
+   "file": "mcp-web-checks-1gq47k515s.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "f0958bed122e30d13a3e535a5a33c37f01d38306db14c8b8024c56fd7f8c9aee",
+   "iconUrl": "https://webchecks.app/apple-touch-icon.png",
+   "pageUrl": "https://webchecks.app/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.555Z"
+  },
+  "api-cellect-data-0qtuilb14a": {
+   "file": "api-cellect-data-0qtuilb14a.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "4a32e27bebd7ee9ce8cb64b921ad2ff873a3200596903b63677de71a28da180b",
+   "iconUrl": "https://www.cellect.ai/assets/brand/cellect/cellect-apple-touch-icon-180.png",
+   "pageUrl": "https://www.cellect.ai/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.582Z"
+  },
+  "mcp-sealqr-00uvnp21hs": {
+   "file": "mcp-sealqr-00uvnp21hs.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "ce2fe7400bd178911eafda8eb6b0b20fcda63d52216aac8a5c7b96b0f3f0cd8c",
+   "iconUrl": "https://sealqr.codes/apple-touch-icon.png",
+   "pageUrl": "https://sealqr.codes/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.592Z"
+  },
+  "mcp-cannonball-0lo47791eh": {
+   "file": "mcp-cannonball-0lo47791eh.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "ab4c55f3a70ca29de24b7e78d04a03054bf10a7b80f454c0bca32d0b1164cdc3",
+   "iconUrl": "https://cannonballdata.com/brand/apple-touch-icon.png",
+   "pageUrl": "https://cannonballdata.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.695Z"
+  },
+  "api-north-korea-hub-0db34ly0bw": {
+   "file": "api-north-korea-hub-0db34ly0bw.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "d15e07bb51727086655145215c0a853e97f4556ec9e65f27c2c389ddad891a10",
+   "iconUrl": "https://northkoreahub.com/apple-touch-icon.png",
+   "pageUrl": "https://northkoreahub.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.747Z"
+  },
+  "api-paleobiology-database-0dycfn71x8": {
+   "file": "api-paleobiology-database-0dycfn71x8.ico",
+   "width": 64,
+   "height": 64,
+   "sha256": "5097ff0b175f87723ea885636e4d2150cd223c2039787581eea634f03936f5d4",
+   "iconUrl": "https://paleobiodb.org/favicon.ico",
+   "pageUrl": "https://paleobiodb.org/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:37.886Z"
+  },
+  "api-reference-source-02fmi3a0ei": {
+   "file": "api-reference-source-02fmi3a0ei.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "c7e8b0c08ab512add64ea10329f2af49e38e96291e35a717deb294e99fb5e24b",
+   "iconUrl": "https://referencesource.org/apple-touch-icon.png",
+   "pageUrl": "https://referencesource.org/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.900Z"
+  },
+  "mcp-simowl-1qyvn4p0w8": {
+   "file": "mcp-simowl-1qyvn4p0w8.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "07ef387247dfebf0da92fe9712eab24201aaeb68cb6bc323138965eb59d564c6",
+   "iconUrl": "https://simowl.com/apple-icon.png?apple-icon.2wfg23edvv28x.png",
+   "pageUrl": "https://simowl.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.906Z"
+  },
+  "api-la-grande-carte-0jzjyhz0it": {
+   "file": "api-la-grande-carte-0jzjyhz0it.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "95738d2b8184f9007a12cd4f2cf4144bf19d3a9b64d174d3a2f607f1a1524998",
+   "iconUrl": "https://lagrandecarte.fr/apple-touch-icon.png",
+   "pageUrl": "https://lagrandecarte.fr/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.940Z"
+  },
+  "mcp-givagent-01fdcd913g": {
+   "file": "mcp-givagent-01fdcd913g.ico",
+   "width": 32,
+   "height": 32,
+   "sha256": "361fde5372e74c28b27b72a988a182930dd061878139d9d0159a4fdba578a3c9",
+   "iconUrl": "https://givagent.io/favicon.ico",
+   "pageUrl": "https://givagent.io/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:37.982Z"
+  },
+  "api-feutex-0uiodnd08h": {
+   "file": "api-feutex-0uiodnd08h.png",
+   "width": 512,
+   "height": 512,
+   "sha256": "80649eb4d517b9c67ec27c9c6f410616df7b4c60862f1ecf7889827bfd25c7a3",
+   "iconUrl": "https://feutex.com/favicon.ico",
+   "pageUrl": "https://feutex.com/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:38.187Z"
+  },
+  "api-euler-stream-1ox1e4g1rb": {
+   "file": "api-euler-stream-1ox1e4g1rb.png",
+   "width": 64,
+   "height": 64,
+   "sha256": "38ea81c5630281c956e4924bfdf0ef220a81fb05eb4ee3660b0d29a9ab4dc490",
+   "iconUrl": "https://www.eulerstream.com/origin/favicon.ico",
+   "pageUrl": "https://www.eulerstream.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.291Z"
+  },
+  "api-1club-1rm2bhw094": {
+   "file": "api-1club-1rm2bhw094.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "d5891fd74062456075d925a913efda16ad0674b8ea9b6b5ae689c1a880412180",
+   "iconUrl": "https://docs.1club.ai/mintlify-assets/_mintlify/favicons/1club/s8VCyK5jYOjTojj3/_generated/favicon/android-chrome-192x192.png",
+   "pageUrl": "https://docs.1club.ai/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.392Z"
+  },
+  "api-presagiora-0lgjxr81aw": {
+   "file": "api-presagiora-0lgjxr81aw.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "944ad602e27b784910760f69499455e55c661308f0e4914c0976d85badd995d1",
+   "iconUrl": "https://www.presagiora.com/apple-icon.png?apple-icon.1geno-2e-5jwp.png",
+   "pageUrl": "https://www.presagiora.com/en",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.570Z"
+  },
+  "api-oddsgrid-0c6jq021m2": {
+   "file": "api-oddsgrid-0c6jq021m2.png",
+   "width": 32,
+   "height": 32,
+   "sha256": "6a3a1ad152a4899e3a5d21182e8ce93d46427128b2123a41e920ec0a9f5ff58b",
+   "iconUrl": "https://oddsgrid.dev/favicon-32.png",
+   "pageUrl": "https://oddsgrid.dev/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.673Z"
+  },
+  "api-ktemia-0u4zpf9020": {
+   "file": "api-ktemia-0u4zpf9020.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "7703b9b04fc337e6133da8b22896a6db6a94b781a6ca35c53533765ff5093bb3",
+   "iconUrl": "https://www.ktemia.com/apple-touch-icon.png",
+   "pageUrl": "https://www.ktemia.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.698Z"
+  },
+  "api-fakexlab-1g83oy00dt": {
+   "file": "api-fakexlab-1g83oy00dt.png",
+   "width": 192,
+   "height": 192,
+   "sha256": "a46df236b55b3586138f33b157bae7e58d861716ce57bf01e12adea93536c94b",
+   "iconUrl": "https://fakexlab.com/wp-content/uploads/2026/10/cropped-icon-512-192x192.png",
+   "pageUrl": "https://fakexlab.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.733Z"
+  },
+  "api-crossfit-results-1a1vjve0rz": {
+   "file": "api-crossfit-results-1a1vjve0rz.png",
+   "width": 512,
+   "height": 512,
+   "sha256": "25d6bad8a2d81a28ff45a7d79c7ec45b784d37844db171291a9c7d39cc6948e1",
+   "iconUrl": "https://crossfitapi.com/icon-512.png",
+   "pageUrl": "https://crossfitapi.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.770Z"
+  },
+  "api-filmstills-17foz8c1hw": {
+   "file": "api-filmstills-17foz8c1hw.ico",
+   "width": 48,
+   "height": 48,
+   "sha256": "810a1dc8b35ec6811238daffb7300dd8446a63a0673d1ca97c0e50c7f94af3ff",
+   "iconUrl": "https://filmstills.io/favicon.ico",
+   "pageUrl": "https://filmstills.io/",
+   "method": "default-path",
+   "fetchedAt": "2026-12-28T16:56:38.805Z"
+  },
+  "api-fine-print-nba-063y9vc1nf": {
+   "file": "api-fine-print-nba-063y9vc1nf.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "693f84449e7ab46a6819083f5abc98c160b1ea901e2b66be4d113479b96c3b9d",
+   "iconUrl": "https://fineprintanalytics.com/static/apple-touch-icon.png",
+   "pageUrl": "https://fineprintanalytics.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:38.830Z"
+  },
+  "api-commercelogica-0syk8nv1vq": {
+   "file": "api-commercelogica-0syk8nv1vq.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "e397222dbaa04e428922dcab8f18c6c9cee0f0ca556a654a8d40c7b39048f666",
+   "iconUrl": "https://commercelogica.com/static/img/apple-touch-icon.e199deff7c44.png",
+   "pageUrl": "https://commercelogica.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:39.556Z"
+  },
+  "api-verifieddose-1548yfh1ok": {
+   "file": "api-verifieddose-1548yfh1ok.png",
+   "width": 180,
+   "height": 180,
+   "sha256": "ee2e3537c2899e15b16062e598685585ac8ac6d6bb921042bbf279706ab3e0c6",
+   "iconUrl": "https://verifieddose.com/static/brand/apple-touch-icon.7f4726f66088.png",
+   "pageUrl": "https://verifieddose.com/",
+   "method": "declared",
+   "fetchedAt": "2026-12-28T16:56:39.779Z"
   }
  },
  "misses": {
@@ -21542,6 +22272,26 @@
   "api-routeanyday-0f4414d178": "not a PNG, JPEG, WebP, GIF or ICO image",
   "api-prosto-tools-1guhkpm1tg": "not a PNG, JPEG, WebP, GIF or ICO image",
   "api-securexcel-07gm0fd0nk": "not a PNG, JPEG, WebP, GIF or ICO image",
-  "api-waymatrix-1ofde99002": "HTTP 404"
+  "api-waymatrix-1ofde99002": "HTTP 404",
+  "api-k7labs-date-maths-0xgsn310i1": "HTTP 404",
+  "api-chronary-1uku96w18s": "HTTP 404",
+  "api-gp-digital-web-data-1gu3trk0od": "no own site to read",
+  "api-tradermarketcap-0500anv131": "HTTP 404",
+  "api-rentley-pdf-0vil8z71az": "HTTP 404",
+  "api-btcmox-0m9t9h91rv": "HTTP 404",
+  "api-wuqiongzhiwai-llms-txt-validator-1q7oiaz0rw": "not a PNG, JPEG, WebP, GIF or ICO image",
+  "api-koubo-radar-064ame516v": "HTTP 404",
+  "api-chartsly-192qne81fd": "HTTP 404",
+  "api-label-clerk-11af7am032": "HTTP 404",
+  "mcp-datatoll-18gyzvu1us": "network error",
+  "mcp-ebbr-0vgmdqf0es": "HTTP 404",
+  "api-harvard-dataverse-1hb6vcl0ol": "HTTP 404",
+  "api-arkhas-feen-0p3jyuw0bm": "HTTP 404",
+  "api-parcelpermit-0w1sbx00ts": "HTTP 404",
+  "api-planetrack-0883cia0b6": "HTTP 403",
+  "api-locrank-0dh85df1xg": "HTTP 404",
+  "api-auroraoval-1utwa8002l": "HTTP 404",
+  "api-deeper-questions-1wh3xwr0mi": "HTTP 404",
+  "api-barowatch-1ws50001rd": "HTTP 404"
  }
 }
